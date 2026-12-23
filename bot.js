@@ -12,7 +12,7 @@ const COURSES_RAW = process.env.COURSES || "2,3,4";
 const STUDENTS_RAW = process.env.STUDENTS || "";
 const TEST_ONLY = process.env.TEST_ONLY === "1" || process.env.TEST_ONLY === "true";
 const GIT_AUTO_COMMIT = process.env.GIT_AUTO_COMMIT === "1";
-const CONCURRENCY = Math.max(1, Number(process.env.CONCURRENCY || 4));
+const CONCURRENCY = Math.max(1, Number(process.env.CONCURRENCY || 8));
 
 const CACHE_FILE = path.join(process.cwd(), "answers-cache.json");
 const STATUS_FILE = path.join(process.cwd(), "status.json");
@@ -21,12 +21,6 @@ const WORD_NUMS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const normText = (s) => String(s || "").replace(/\s+/g, " ").trim();
 const normKey = (s) => normText(s).toLowerCase();
-
-function maskUser(u) {
-  const s = String(u || "").trim();
-  if (s.length <= 3) return "***";
-  return s.slice(0, 3) + "***";
-}
 
 function loadJson(filePath, fallback) {
   try {
@@ -150,7 +144,7 @@ function storeCheckCache(cache, qText, opts, pickedIndices) {
   }
 }
 
-// ---------- Fast Moodle HTTP Session (Keep-Alive + 3x Fast Retry) ----------
+// ---------- Fast Moodle HTTP Session ----------
 class MoodleSession {
   constructor(baseUrl) {
     this.baseUrl = baseUrl;
@@ -203,7 +197,7 @@ class MoodleSession {
       let lastErr;
       for (let attempt = 1; attempt <= maxRetries; attempt++) {
         const controller = new AbortController();
-        const timer = setTimeout(() => controller.abort(), options.timeoutMs || 25000);
+        const timer = setTimeout(() => controller.abort(), options.timeoutMs || 15000);
         try {
           res = await fetch(url, {
             method,
@@ -220,7 +214,7 @@ class MoodleSession {
             ? (err.cause.code || err.cause.message || String(err.cause))
             : err.message;
           if (attempt < maxRetries) {
-            const waitMs = 1500 * attempt;
+            const waitMs = 1000 * attempt;
             console.warn(`  [Retry ${attempt}/${maxRetries} in ${waitMs / 1000}s] ${url} -> ${causeMsg}`);
             await sleep(waitMs);
           }
@@ -815,15 +809,15 @@ async function runPool(items, concurrency, worker) {
   await Promise.all(runners);
 }
 
-// Fast parallel note processing (4 at a time)
+// Ultra-fast parallel note processing (8 at a time, zero sleep)
 async function processCourseNotes(session, notes, stats) {
   await runPool(notes, CONCURRENCY, async (note) => {
     try {
-      if (note.manualCmid) {
-        await session.markDoneManual(note.manualCmid);
-      }
-      const res = await session.getHtml(note.href);
-      if (res.isHtml && res.$) {
+      const tasks = [session.getHtml(note.href)];
+      if (note.manualCmid) tasks.push(session.markDoneManual(note.manualCmid));
+      const [res] = await Promise.all(tasks);
+
+      if (res && res.isHtml && res.$) {
         if (res.url.includes("/mod/book/view.php")) {
           const chUrls = new Set();
           res.$('a[href*="chapterid="]').each((_, a) => {
@@ -833,17 +827,20 @@ async function processCourseNotes(session, notes, stats) {
               if (u.toString() !== res.url) chUrls.add(u.toString());
             } catch (_) {}
           });
-          await runPool(Array.from(chUrls).slice(0, 15), CONCURRENCY, async (cu) => {
-            await session.getHtml(cu).catch(() => {});
-          });
+          if (chUrls.size > 0) {
+            await runPool(Array.from(chUrls).slice(0, 15), CONCURRENCY, async (cu) => {
+              await session.getHtml(cu).catch(() => {});
+            });
+          }
         }
-        await markDocDone(session, res.html, res.$, res.url);
+        if (!note.manualCmid) {
+          await markDocDone(session, res.html, res.$, res.url);
+        }
       }
       stats.notesDone++;
     } catch (err) {
       console.warn(`  Note error (${note.name.slice(0, 30)}): ${err.message}`);
     }
-    await sleep(100);
   });
 }
 
@@ -1084,7 +1081,6 @@ async function solveQuiz(session, quiz, cache, stats, allowReattempt = false) {
     params.set(nextName, nextBtn.val() || normText(nextBtn.text()) || "Next page");
     if (!params.get("sesskey") && session.sesskey) params.set("sesskey", session.sesskey);
 
-    await sleep(100);
     cur = await session.postForm(actionUrl, params);
   }
 }
@@ -1182,7 +1178,6 @@ async function runCourse(session, courseId, cache, stats) {
         } catch (err) {
           console.warn(`  Quiz error (${quiz.name}): ${err.message}`);
         }
-        await sleep(100);
       }
     }
 
@@ -1250,7 +1245,7 @@ async function main() {
 
   for (let i = 0; i < students.length; i++) {
     const st = students[i];
-    const tag = `S${i + 1}/${students.length} (${maskUser(st.username)})`;
+    const tag = `S${i + 1}/${students.length} (${st.username})`;
     const t0 = Date.now();
     const stats = {
       notesDone: 0,
@@ -1262,7 +1257,7 @@ async function main() {
       unsupported: 0,
       skipped: 0
     };
-    const resultEntry = { student: maskUser(st.username), ok: false, durationSec: 0, ...stats, error: "" };
+    const resultEntry = { student: st.username, ok: false, durationSec: 0, ...stats, error: "" };
 
     console.log(`\n=== ${tag} ===`);
     try {
@@ -1287,9 +1282,9 @@ async function main() {
 
     saveJson(CACHE_FILE, cache);
     saveJson(STATUS_FILE, status);
-    const g = gitSaveProgress(`student-${i + 1}`);
+    const g = gitSaveProgress(`${st.username}`);
     if (!g.ok) {
-      status.gitWarnings.push(`S${i + 1}: ${g.error}`);
+      status.gitWarnings.push(`S${i + 1} (${st.username}): ${g.error}`);
       saveJson(STATUS_FILE, status);
     }
   }
