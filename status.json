@@ -1,10 +1,10 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-23T16:49:02.522Z",
-  "updatedAt": "2026-12-23T18:43:55.503Z",
-  "running": true,
-  "currentStudent": "motta_sec920_@gmail.com",
-  "currentStep": "Course 4...",
+  "updatedAt": "2026-12-23T18:43:56.799Z",
+  "running": false,
+  "currentStudent": "",
+  "currentStep": "Completed",
   "model": "qwen2.5:3b",
   "ollamaPreflightSec": 2.7,
   "courses": [
@@ -17,7 +17,6 @@
   "cacheSize": 1436,
   "gitWarnings": [],
   "logs": [
-    "[17:00:41] [WARN] [WARN] Unsupported drag-and-drop question detected in: M2 Session 4 Self-check Quiz",
     "[17:00:51] Submitted quiz: M2 Session 4 Self-check Quiz",
     "[17:00:51] [Course 2] Certificate still locked — starting recovery round 2/3...",
     "[17:01:00] [Course 2] R2 Pass 1: processing 121 note(s) (x8)...",
@@ -266,7 +265,8 @@
     "[18:42:35] [Course 4] Quiz: Final Assessment Quiz",
     "[18:43:50] Submitted quiz: Final Assessment Quiz",
     "[18:43:53] [Course 4] Certificate is OPEN!",
-    "[18:43:55] [OK] Pushed answers-cache.json & status.json to main (motta_sec920_@gmail.com-c4)"
+    "[18:43:55] [OK] Pushed answers-cache.json & status.json to main (motta_sec920_@gmail.com-c4)",
+    "[18:43:56] [OK] Pushed answers-cache.json & status.json to main (motta_sec920_@gmail.com)"
   ],
   "results": [
     {
@@ -288,5 +288,6 @@
       },
       "error": ""
     }
-  ]
+  ],
+  "finishedAt": "2026-12-23T18:43:56.799Z"
 }
