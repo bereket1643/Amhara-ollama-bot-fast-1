@@ -4340,5 +4340,146 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|which step ensures your content is usable by people with different abilities?|accessibility||distribution||exporting||publishing": {
+    "ans": "Accessibility"
+  },
+  "mcq2|which digital content principle ensures that your content matches audience interests?|clarity||consistency||engagement||relevance": {
+    "ans": "Relevance"
+  },
+  "mcq2|which of the following is a key reflection question for content promotion?|did i export the file?||how many fonts did i use?||what resolution did i use?||which platforms worked best for reaching the audience?": {
+    "ans": "Which platforms worked best for reaching the audience?"
+  },
+  "mcq2|facts and raw data are automatically protected by copyright.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|what is the main purpose of integrating multiple digital products?|combine elements into a cohesive, professional project||ensure it can be printed||increase download speed||reduce file size": {
+    "ans": "Combine elements into a cohesive, professional project"
+  },
+  "mcq2|which is an optional element when publishing on youtube?|tags and playlist||title||video file||visibility": {
+    "ans": "Video file"
+  },
+  "mcq2|which step is first when integrating content?|add citations||merge media||publish||select and gather sources": {
+    "ans": "Select and gather sources"
+  },
+  "mcq2|you must always pay for using images online.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|account management helps identify and authenticate users.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|the main purpose of account management is to:|block internet connections||share passwords easily||speed up devices||track user access and protect data": {
+    "ans": "Track user access and protect data"
+  },
+  "mcq2|secure practices mainly aim to:|change system colors||disable backups||increase document size||protect data and privacy in software use": {
+    "ans": "Protect data and privacy in software use"
+  },
+  "mcq2|which feature checks if packets belong to an existing connection?|logging||proxy service||stateful inspection||vpn": {
+    "ans": "Stateful Inspection"
+  },
+  "mcq2|nat hides internal ip addresses for better security.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|ddos attacks aim to overload systems and make them unavailable.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|zero-day exploits are harmless vulnerabilities.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|a digital threat refers to:|a danger that targets systems or data||a password generator||a software update||a website feature": {
+    "ans": "A danger that targets systems or data"
+  },
+  "mcq2|which is not a secure practice?|encrypting data||restricting editing||setting strong passwords||sharing unprotected files over public wi-fi": {
+    "ans": "Sharing unprotected files over public Wi-Fi"
+  },
+  "mcq2|why is it important to update device firmware and applications regularly?|to delete old files automatically||to improve compatibility and fix bugs||to make the device look new||to slow down performance": {
+    "ans": "To improve compatibility and fix bugs"
+  },
+  "mcq2|blue screen errors are never caused by driver issues.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|regular maintenance of software and network settings helps prevent problems.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|compatibility issues may cause apps not to function properly.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|if a wi-fi connection keeps dropping, what is a common solution?|clear browser history||delete all apps||restart the router and device||turn off device completely": {
+    "ans": "Restart the router and device"
+  },
+  "mcq2|which sdlc stage includes releasing software to users?|analysis||deployment||planning||testing": {
+    "ans": "Deployment"
+  },
+  "mcq2|which soft skill is essential for developers?|communication||eating fast||ignoring feedback||sleeping early": {
+    "ans": "Communication"
+  },
+  "mcq2|which flowchart symbol represents a decision?|diamond||parallelogram||rectangle||triangle": {
+    "ans": "Diamond"
+  },
+  "mcq2|which team role ensures both client and server tasks work together smoothly?|back-end||front-end||full-stack||secretary": {
+    "ans": "Full-stack"
+  },
+  "mcq2|the main purpose of algorithm design is to:|create slow programs||delete files||draw pictures||solve problems efficiently": {
+    "ans": "Solve problems efficiently"
+  },
+  "mcq2|which of the following is a programming skill?|cooking||debugging||driving||singing": {
+    "ans": "Debugging"
+  },
+  "mcq2|which type of vcs stores versions only on a user’s machine?|centralized vcs||distributed vcs||global vcs||local vcs": {
+    "ans": "Local VCS"
+  },
+  "mcq2|which sdlc phase includes writing the actual code?|analysis||implementation||maintenance||planning": {
+    "ans": "Implementation"
+  },
+  "mcq2|which is a common feature of proprietary software?|community driven||free modification||requires license||source code is public": {
+    "ans": "Requires license"
+  },
+  "mcq2|which browser is open-source?|chrome||edge||firefox||safari": {
+    "ans": "Firefox"
+  },
+  "mcq2|you want to transfer files from your phone to laptop quickly and reliably. which connection is best?|ethernet||hdmi||usb type-c||vga": {
+    "ans": "USB Type-C"
+  },
+  "mcq2|you are preparing a document. the preliminary pages (abstract, acknowledgment) must use roman numerals (i, ii, iii), while the main content must use arabic numbers (1, 2, 3). what is the best approach?|change font style of page numbers||insert page numbers once and manually edit them||use different first page option only||use section breaks and format each section separately": {
+    "ans": "Use Section Breaks and format each section separately"
+  },
+  "mcq2|a user shares a google drive file and allows “commenter” access. what can the receiver do?|change ownership||delete file||edit file content||only view and add comments": {
+    "ans": "Only view and add comments"
+  },
+  "mcq2|you want to discuss a sensitive organizational issue safely. which method is best?|blog post||open twitter thread||private message or closed group||public facebook post": {
+    "ans": "Private message or closed group"
+  },
+  "mcq2|you opened google docs, created a document, and wrote your content, but you did not click the “share” button before asking your team to edit it. what is the problem in this situation?|document is empty||document is not shared||document is offline||file is corrupted": {
+    "ans": "Document is not shared"
+  },
+  "mcq2|while uploading your video, you are asked to choose between public, private, and unlisted. if you want only your classmates with the link to view it, what should you select?|draft||private||public||unlisted": {
+    "ans": "Private"
+  },
+  "mcq2|after sharing your project, what should you do to improve future work?|delete the content||ignore feedback||monitor views, comments, and engagement||stop publishing": {
+    "ans": "Monitor views, comments, and engagement"
+  },
+  "mcq2|in canva, what is the first step to create a school poster?|add animation||add music||choose a template||export file": {
+    "ans": "Choose a template"
+  },
+  "mcq2|which one of the following is the best password example?|0123456789012345||88888888888888||password123456||sun!river#93": {
+    "ans": "Sun!River#93"
+  },
+  "mcq2|a system administrator notices repeated failed login attempts on a company server from different locations within a short time. what type of attack is most likely occurring?|brute-force attack||data backup failure||phishing attack||software update": {
+    "ans": "Brute-force attack"
+  },
+  "mcq2|which solution helps resolve authentication errors in wi-fi?|clear browser cache||re-enter the correct password||restart the access point||update graphics drivers": {
+    "ans": "Re-enter the correct password"
+  },
+  "mcq2|what does a dns configuration error prevent?|connecting to wi-fi signal||running applications||translating domain names into ip addresses||updating drivers": {
+    "ans": "Translating domain names into IP addresses"
+  },
+  "mcq2|what is the correct approach when troubleshooting a problem?|go from simple to complex||ignore symptoms||randomly change settings||start with complex solutions": {
+    "ans": "Go from simple to complex"
+  },
+  "mcq2|a programmer creates a flowchart to represent the logic of a program before implementation. why a programmer is forced to use a flowchart?|to compile the code||to execute the program||to store data permanently||to visualize and plan the solution": {
+    "ans": "To visualize and plan the solution"
+  },
+  "mcq2|a software company wants to ensure their application works on windows, linux, and macos systems. what should developers consider during development?|cross-platform compatibility||file extensions only||hardware size||screen brightness": {
+    "ans": "Cross-platform compatibility"
   }
 }
