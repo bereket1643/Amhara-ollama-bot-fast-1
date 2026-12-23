@@ -4324,5 +4324,11 @@
   },
   "mcq2|you are tasked with customizing a freelance resume for a client who has experience in web design and digital training. which approach would best showcase their skills and services in a way that requires strategic thinking and planning?|focus on unrelated part-time jobs.||highlight practical, creative, and client-oriented skills, include design and coding projects, and provide clear examples of services offered.||list only their educational background.||only mention awards and scholarships.": {
     "ans": "Highlight practical, creative, and client-oriented skills, include design and coding projects, and provide clear examples of services offered."
+  },
+  "mcq2|an it technician replaces hardware immediately without checking logs or errors. which troubleshooting step was skipped?|documentation||implementation||observation and data collection||solution testing": {
+    "ans": "Observation and data collection"
+  },
+  "mcq2|which operator checks equality?|!=||=||==||>": {
+    "ans": "=="
   }
 }
