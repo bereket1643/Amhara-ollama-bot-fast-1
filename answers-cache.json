@@ -3712,5 +3712,32 @@
   },
   "mcq2|what are specialized digital technologies mainly used for?|entertainment only||general-purpose activities like sending emails||performing specific tasks in particular fields or industries||replacing human workers completely": {
     "ans": "Performing specific tasks in particular fields or industries"
+  },
+  "mcq2|which security practice is recommended when using specialized tools on a shared computer?|always log out after use||disable two-factor authentication (2fa)||keep your account logged in for faster access||share your password with classmates": {
+    "ans": "Always log out after use"
+  },
+  "mcq2|what is one key reason specialized digital tools matter?|they allow workers to handle large amounts of data easily||they make hardware unnecessary||they reduce internet usage||they replace all human decisions": {
+    "ans": "They allow workers to handle large amounts of data easily"
+  },
+  "mcq2|which of the following is an example of a healthcare digital tool?|electronic health records (ehr)||excel||premiere pro||solidworks": {
+    "ans": "Electronic Health Records (EHR)"
+  },
+  "mcq2|which of the following is an example of a specialized tool in education?|autocad||google classroom||photoshop||quickbooks": {
+    "ans": "Google Classroom"
+  },
+  "mcq2|what type of digital tool is autocad considered?|desktop-based specialized tool||general-purpose tool||mobile app||web-based tool": {
+    "ans": "Desktop-based specialized tool"
+  },
+  "mcq2|which of the following is an example of a desktop-based specialized tool?|google classroom||microsoft excel||moodle||weather app": {
+    "ans": "Microsoft Excel"
+  },
+  "mcq2|why is it important to evaluate ai outputs before applying them in a professional setting?|because ai always gives wrong answers||because ai can only work offline||it is not important||to ensure decisions based on ai results are accurate and ethical": {
+    "ans": "To ensure decisions based on AI results are accurate and ethical"
+  },
+  "mcq2|what is the main role of ai in transportation?|designing music playlists||editing documents||predicting traffic and suggesting routes||translating languages": {
+    "ans": "Predicting traffic and suggesting routes"
+  },
+  "mcq2|which of the following is not a responsible use of ai in education?|asking ai to explain a difficult math problem||copying ai-generated answers directly into an exam||using ai to check spelling and grammar in an assignment||using ai to summarize a long article for easier understanding": {
+    "ans": "Copying AI-generated answers directly into an exam"
   }
 }
