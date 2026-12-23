@@ -1,1 +1,33 @@
-{}
+{
+  "mode": "LIVE",
+  "startedAt": "2026-12-23T09:14:21.428Z",
+  "updatedAt": "2026-12-23T11:03:34.373Z",
+  "running": true,
+  "model": "qwen2.5:3b",
+  "ollamaPreflightSec": 2.9,
+  "courses": [
+    "2",
+    "3",
+    "4"
+  ],
+  "totalStudents": 1,
+  "completedStudents": 1,
+  "cacheSize": 1165,
+  "gitWarnings": [],
+  "results": [
+    {
+      "student": "motta_sec945_@gmail.com",
+      "ok": true,
+      "durationSec": 6553,
+      "notesDone": 690,
+      "quizzesDone": 124,
+      "questionsAnswered": 1874,
+      "cacheHits": 705,
+      "ollamaCalls": 1157,
+      "fallbackGuesses": 4,
+      "unsupported": 6,
+      "skipped": 0,
+      "error": ""
+    }
+  ]
+}
