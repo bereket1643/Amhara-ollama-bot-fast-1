@@ -3536,5 +3536,17 @@
   },
   "mcq2|before printing, you should always:|add random images||export as jpg||review spelling and layout||save in notepad": {
     "ans": "Review spelling and layout"
+  },
+  "mcq2|templates in publisher restrict all customization.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|to add a text box in publisher, you should:|go to insert → draw text box||type directly on the page||use the format tab only||use the home tab exclusively": {
+    "ans": "Type directly on the page"
+  },
+  "mcq2|which tool is most suitable for creating a newsletter with a mix of text and images?|calculator||microsoft publisher||microsoft word||notepad": {
+    "ans": "Microsoft Publisher"
+  },
+  "mcq2|which of the following is an acceptable way to share your publication?|all of the above||email attachment||print||usb drive": {
+    "ans": "All of the above"
   }
 }
