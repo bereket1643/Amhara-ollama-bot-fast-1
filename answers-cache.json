@@ -3976,5 +3976,38 @@
   },
   "mcq2|suppose you are advising a friend who wants to quickly set up a visually appealing portfolio for a storytelling project. which platform would you recommend and what reasoning supports your choice?|canva, because it is best for visual storytelling and quick setup.||google sites, because it is best for simple, free, and collaborative portfolios.||wix, because it is best for a long-term professional website.||wix, because it offers customizable templates for personal websites.": {
     "ans": "Canva, because it is best for visual storytelling and quick setup."
+  },
+  "mcq2|to identify your target audience for a digital service, what is the best approach?|ask yourself who your customers are, define their age, location, needs, and interests.||choose customers randomly without considering their characteristics.||only focus on the product and ignore the audience.||select the audience based on the popularity of your service alone.": {
+    "ans": "Ask yourself who your customers are, define their age, location, needs, and interests."
+  },
+  "mcq2|you write a php script to fetch all records from a users table. you use $result = $conn->query(\"select * from users\");. which method correctly loops through each row and prints the name column?|$row = $result->fetch_object(); echo $row['name'];||for($i=0; $i < $result->num_rows; $i++) { echo $result[$i]['name']; }||foreach($result as $row) { echo $row->name; }||while($row = $result->fetch_assoc()) { echo $row['name']; }": {
+    "ans": "foreach($result as $row) { echo $row->name; }"
+  },
+  "mcq2|a form has a field \"age\". the validation script should ensure the age is a number between 1 and 120. which validation order is most logical?|check if empty ? check if numeric ? check range.||check numeric first, then empty, then range.||check range ? check numeric ? check empty.||only check range; empty will automatically fail.": {
+    "ans": "Check numeric first, then empty, then range."
+  },
+  "mcq2|you have a for loop: for ($i = 1; $i <= 5; $i++). inside, you have if ($i == 3) break;. what numbers are printed?|1, 2||1, 2, 3||1, 2, 3, 4, 5||1, 2, 4, 5": {
+    "ans": "1, 2, 3, 4, 5"
+  },
+  "mcq2|you install xampp and save a php file test.php in c:\\xampp\\htdocs\\mysite\\. you open http://localhost/test.php in your browser, but the browser displays the raw php code instead of executing it. what is the most likely cause?|apache is not running or the file is not inside htdocs.||php is not installed.||the file contains html tags.||the file extension should be .html.": {
+    "ans": "Apache is not running or the file is not inside htdocs."
+  },
+  "mcq2|a company selects a tool that must grow with future needs and integrate with existing systems. which factor is most important?|color of interface||file size||number of icons||scalability, interoperability, and security": {
+    "ans": "Scalability, interoperability, and security"
+  },
+  "mcq2|employees manually approve every document, causing delays. what is the best solution?|hire more staff only||increase paperwork||stop approvals completely||use workflow automation tools": {
+    "ans": "Use workflow automation tools"
+  },
+  "mcq2|a programmer uses map(int, input().split()). what is the purpose?|convert inputs to integers||remove duplicates||sort data||store strings": {
+    "ans": "Convert inputs to integers"
+  },
+  "mcq2|print(10 // 3)|1||3||3.3||4": {
+    "ans": "1"
+  },
+  "mcq2|what is the main difference between list and tuple?|both mutable||list mutable, tuple immutable||no difference||tuple mutable": {
+    "ans": "Both mutable"
+  },
+  "mcq2|print(bool(0))|error||false||none||true": {
+    "ans": "True"
   }
 }
