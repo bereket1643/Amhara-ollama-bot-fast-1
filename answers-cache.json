@@ -4138,5 +4138,53 @@
   },
   "mcq2|the best password example is:|123456||mihretu1990||password123||sun!river#93": {
     "ans": "Sun!River#93"
+  },
+  "mcq2|nat (network address translation) is used to:|create backups||hide internal ip addresses||remove malware||speed up connections": {
+    "ans": "Hide internal IP addresses"
+  },
+  "mcq2|a firewall protects against unauthorized network access.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which of the following best defines account management?|creating and maintaining secure user accounts||designing websites||installing new software||managing online games": {
+    "ans": "Creating and maintaining secure user accounts"
+  },
+  "mcq2|which of the following is not a factor in mfa?|something you are||something you forgot||something you have||something you know": {
+    "ans": "Something you forgot"
+  },
+  "mcq2|one of the best defenses against social engineering is:|disabling mfa||employee training and awareness||ignoring emails||using weak passwords": {
+    "ans": "Employee training and awareness"
+  },
+  "mcq2|what type of privacy controls app access to camera or location?|account privacy||collaboration privacy||device privacy||file-level privacy": {
+    "ans": "Device Privacy"
+  },
+  "mcq2|a zero-day exploit targets:|encrypted networks||old software||unknown software vulnerabilities||updated applications": {
+    "ans": "Unknown software vulnerabilities"
+  },
+  "mcq2|encryption ensures that:|files are publicly visible||files are renamed||only authorized users can read the file||passwords are shared easily": {
+    "ans": "Only authorized users can read the file"
+  },
+  "mcq2|password-protecting files means:|anyone can access the file||it deletes automatically||only users with a password can open or modify it||the file becomes public": {
+    "ans": "Only users with a password can open or modify it"
+  },
+  "mcq2|password managers can help generate strong passwords.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which option helps limit malicious macros?|disable all macros||disable macros from untrusted sources||enable all macros||install more add-ins": {
+    "ans": "Disable macros from untrusted sources"
+  },
+  "mcq2|ignoring privacy settings can expose confidential data.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|account recovery usually involves:|creating a new computer account||formatting the hard drive||reinstalling software||resetting passwords or using recovery email/phone": {
+    "ans": "Resetting passwords or using recovery email/phone"
+  },
+  "mcq2|router overheating can cause frequent network disconnections.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|device troubleshooting should start with the most complex solutions first.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|what are common causes of frequent crashes or blue screen errors?|low storage only||outdated drivers or incompatible software||slow internet connection||using antivirus software": {
+    "ans": "Outdated drivers or incompatible software"
   }
 }
