@@ -1131,6 +1131,7 @@ async function scanCourseAllItems(session, courseId) {
 
 async function runCourse(session, courseId, cache, stats) {
   const maxCertRounds = 3;
+  let finalCert = { found: false, open: false };
 
   for (let round = 1; round <= maxCertRounds; round++) {
     const attemptedNotes = new Set();
@@ -1146,9 +1147,11 @@ async function runCourse(session, courseId, cache, stats) {
       const scan = await scanCourseAllItems(session, courseId);
       if (!scan.accessible) {
         console.log(`  Course ${courseId}: unavailable / not enrolled.`);
+        stats.certs[String(courseId)] = "N/A";
         return;
       }
       lastCert = scan.cert;
+      finalCert = lastCert;
 
       const pendingNotes = scan.items.filter((it) => !it.done && !it.isQuiz && !attemptedNotes.has(it.href));
       const pendingQuizzes = scan.items
@@ -1159,6 +1162,7 @@ async function runCourse(session, courseId, cache, stats) {
         console.log(`  [TEST_ONLY] Course ${courseId}: found ${scan.items.length} total items | ${pendingNotes.length} pending notes | ${pendingQuizzes.length} pending quizzes | Cert: ${lastCert.found ? (lastCert.open ? "OPEN" : "LOCKED") : "N/A"}`);
         stats.notesFound = (stats.notesFound || 0) + pendingNotes.length;
         stats.quizzesFound = (stats.quizzesFound || 0) + pendingQuizzes.length;
+        stats.certs[String(courseId)] = finalCert.found ? (finalCert.open ? "OPEN" : "LOCKED") : "N/A";
         return;
       }
 
@@ -1186,6 +1190,8 @@ async function runCourse(session, courseId, cache, stats) {
       break;
     }
   }
+
+  stats.certs[String(courseId)] = finalCert.found ? (finalCert.open ? "OPEN" : "LOCKED") : "N/A";
 }
 
 function gitSaveProgress(label) {
@@ -1255,7 +1261,8 @@ async function main() {
       ollamaCalls: 0,
       fallbackGuesses: 0,
       unsupported: 0,
-      skipped: 0
+      skipped: 0,
+      certs: {}
     };
     const resultEntry = { student: st.username, ok: false, durationSec: 0, ...stats, error: "" };
 
