@@ -4255,5 +4255,62 @@
   },
   "mcq2|which of the following best describes system software?|software created only for mobile phones||software for entertainment only||software that runs core computer functions||software used to edit videos": {
     "ans": "Software that runs core computer functions"
+  },
+  "mcq2|a manager has prepared a confidential company report in microsoft word and wants to ensure that only authorized users can open the document, allow team members to edit only specific sections, and share the document as a final version to discourage further changes. the manager goes to file → info → protect document, applies a password, uses the review tab to restrict editing, and marks the document as final before sharing. which combination of actions did the manager most appropriately use?|apply theme + insert table + add comments||encrypt with password + restrict editing + mark as final||insert page numbers + columns + page color||use mail merge + track changes + word count": {
+    "ans": "Encrypt with Password + Restrict Editing + Mark as Final"
+  },
+  "mcq2|a user wants to access a shared printer on a network using the run dialog (win + r). the host computer ip address is 192.168.1.10. which is the correct format to enter to access the shared printer?|//192.168.1.10||\\192.168.1.10||\\\\192.168.1.10||http://192.168.1.10": {
+    "ans": "//192.168.1.10"
+  },
+  "mcq2|before compressing files, what should the student do?|delete all files||open internet browser||rename the computer||select the required files or folder": {
+    "ans": "Select the required files or folder"
+  },
+  "mcq2|which of the following sequences correctly shows the steps to make the public folder accessible over a local area network (lan) in windows?|open control panel → change advanced sharing settings → open network and sharing center → turn on public folder sharing||open control panel → open network and sharing center → change advanced sharing settings → turn on public folder sharing||open network and sharing center → open control panel → turn on public folder sharing → change advanced sharing settings||turn on public folder sharing → open network and sharing center → open control panel → change advanced sharing settings": {
+    "ans": "Open Network and Sharing Center → Open Control Panel → Turn on Public folder sharing → Change advanced sharing settings"
+  },
+  "mcq2|you are emailing an international job for the first time. what is best?|avoid writing complete sentences||formal greeting and polite request||use slang and emojis||“hey, send me notes asap”": {
+    "ans": "Formal greeting and polite request"
+  },
+  "mcq2|after creating a folder in google drive, what should you do next to allow team collaboration?|delete the folder||print the files||rename your computer||share the folder with teammates": {
+    "ans": "Share the folder with teammates"
+  },
+  "mcq2|a group of professionals from bahir dar, addis ababa, and hawassa are jointly preparing a digital learning module using shared online tools without meeting physically. what concept does this scenario best describe?|data backup||digital collaboration||file compression||offline communication": {
+    "ans": "Digital Collaboration"
+  },
+  "mcq2|while reviewing his online presence, dawit notices his comments on youtube videos are visible publicly. these comments are considered:|antivirus logs||digital footprint||private data only||temporary files": {
+    "ans": "Digital footprint"
+  },
+  "mcq2|you posted a video on tiktok but received very low engagement. what is the best improvement?|add relevant hashtags and a clear caption||change the video file format||delete the video||disable comments": {
+    "ans": "Add relevant hashtags and a clear caption"
+  },
+  "mcq2|what is the primary purpose of load balancing in systems?|distribute workloads across multiple resources||encrypt communication||increase storage capacity||reduce software bugs": {
+    "ans": "Distribute workloads across multiple resources"
+  },
+  "mcq2|an employee receives a message that appears to be from their bank asking them to “verify their account” by clicking a link and entering credentials. the website looks identical to the real bank site. what type of attack is this?|denial-of-service attack||firewall breach||malware infection||phishing attack": {
+    "ans": "Phishing attack"
+  },
+  "mcq2|a student is working in a computer lab and notices a loose power cable lying across the floor. other students are walking nearby. what should the student do first?|disconnect all computers||ignore it and continue working||report it and ensure it is secured properly||step over it": {
+    "ans": "Report it and ensure it is secured properly"
+  },
+  "mcq2|a company regularly backs up its data, but stores backups on the same system as the original files. during a ransomware attack, both the original data and backups are encrypted. what should have been done to prevent this situation?|increase internet speed||reduce file size||rename backup files||use cloud-based secure backups": {
+    "ans": "Use cloud-based secure backups"
+  },
+  "mcq2|during a thunderstorm, a company experiences frequent power fluctuations while employees are using desktop computers. what is the best preventive safety measure?|continue working without concern||increase system performance||turn off monitors only||use surge protectors or ups systems": {
+    "ans": "Use surge protectors or UPS systems"
+  },
+  "mcq2|sara cannot access the internet on her laptop, but other students in the same room are connected successfully. she checks wi-fi, and it is turned on. the network shows “connected, no internet.” which action best demonstrates systematic troubleshooting?|format the laptop||replace the router immediately||reset the entire school network||run the network troubleshooter and check ip configuration": {
+    "ans": "Run the network troubleshooter and check IP configuration"
+  },
+  "mcq2|which algorithmic concept describes solving a problem by breaking it into smaller subproblems?|backtracking||brute force||divide and conquer||greedy method": {
+    "ans": "Divide and conquer"
+  },
+  "mcq2|after completing a program, a developer tests it with different inputs to ensure it works correctly in all situations. which problem-solving step does this represent?|decomposition||evaluation and testing||problem identification||solution design": {
+    "ans": "Evaluation and testing"
+  },
+  "mcq2|who designs the user interface of an application?|back-end developer||front-end developer||network engineer||system analyst": {
+    "ans": "Front-End Developer"
+  },
+  "mcq2|a student designs a step-by-step procedure to solve a problem before writing any code. what is this procedure called?|algorithm||debugging||flowchart||program execution": {
+    "ans": "Algorithm"
   }
 }
