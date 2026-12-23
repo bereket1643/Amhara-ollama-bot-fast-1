@@ -3961,5 +3961,20 @@
   },
   "mcq2|your computer suddenly shuts down after running for some time. what is the most likely cause?|brightness setting||keyboard failure||low volume||overheating": {
     "ans": "Overheating"
+  },
+  "mcq2|a business analyzes customer payment data from digital platforms. what is the main benefit of this practice?|eliminates transactions||increases manual work||reduces security||supports better financial decision-making": {
+    "ans": "Supports better financial decision-making"
+  },
+  "mcq2|a merchant uses a qr code system for payments. what is the main advantage of this method?|enables quick and contactless transactions||increases paperwork||requires physical cash||slows down transactions": {
+    "ans": "Enables quick and contactless transactions"
+  },
+  "mcq2|you are tasked with creating a simple online business plan for a new digital service. what are the key components you should include to ensure the plan is organized and testable?|a description of the service, target audience, monetization strategy, and a plan for secure transactions.||a focus on offline marketing strategies.||a random selection of digital tools.||only a list of services and a logo.": {
+    "ans": "A description of the service, target audience, monetization strategy, and a plan for secure transactions."
+  },
+  "mcq2|you are tasked with setting up pricing packages for your fiverr logo design gig. strategically plan and justify a pricing structure that reflects your skill level and time investment, while also considering how to build your reputation as a beginner. which pricing structure best demonstrates this reasoning?|basic - $10: simple logo design; standard - $30: logo + 1 revision; premium - $60: full branding package.||basic - $1: any logo design; standard - $2: logo + 1 revision; premium - $3: full branding package.||basic - $50: simple logo design; standard - $100: logo + 1 revision; premium - $200: full branding package.||basic - $5: simple logo design; standard - $20: logo + 1 revision; premium - $50: full branding package (logo, business card, social media kit).": {
+    "ans": "Basic - $5: Simple logo design; Standard - $20: Logo + 1 revision; Premium - $50: Full branding package (logo, business card, social media kit)."
+  },
+  "mcq2|suppose you are advising a friend who wants to quickly set up a visually appealing portfolio for a storytelling project. which platform would you recommend and what reasoning supports your choice?|canva, because it is best for visual storytelling and quick setup.||google sites, because it is best for simple, free, and collaborative portfolios.||wix, because it is best for a long-term professional website.||wix, because it offers customizable templates for personal websites.": {
+    "ans": "Canva, because it is best for visual storytelling and quick setup."
   }
 }
