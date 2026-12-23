@@ -3562,5 +3562,26 @@
   },
   "mcq2|interactive media encourages:|active participation and feedback||copying text only||ignoring content||passive reading": {
     "ans": "Active participation and feedback"
+  },
+  "mcq2|audio content can be:|blogs||infographics||photographs||voice notes and podcasts": {
+    "ans": "Voice notes and podcasts"
+  },
+  "mcq2|proofreading before printing ensures professional output.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|publisher is better than word for creating detailed layout designs.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|columns help organize text for better readability.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|digital content is defined as:|any type of information created and shared using a digital device||handwritten documents scanned for storage||only images and text||only videos and music shared online": {
+    "ans": "Any type of information created and shared using a digital device"
+  },
+  "mcq2|which tool helps design visually appealing flyers, brochures, and newsletters?|microsoft publisher||notepad||paint||wordpad": {
+    "ans": "Microsoft Publisher"
+  },
+  "mcq2|when creating digital content, you should always:|avoid adding images||consider purpose, audience, format, and creativity||skip planning for faster results||use as many fonts as possible": {
+    "ans": "Consider purpose, audience, format, and creativity"
   }
 }
