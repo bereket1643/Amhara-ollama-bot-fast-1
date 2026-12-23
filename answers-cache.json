@@ -4105,5 +4105,38 @@
   },
   "mcq2|what should you do when in doubt about using someone else’s digital content?|compress the file||create your own original content||remove attribution||use it freely": {
     "ans": "Create your own original content"
+  },
+  "mcq2|which factor is most important when choosing a distribution channel?|amount of free storage||color of the platform||number of fonts available||size of your audience on that platform": {
+    "ans": "Color of the platform"
+  },
+  "mcq2|which step comes first in creating digital content?|editing and refining||planning||publishing||researching and gathering resources": {
+    "ans": "Researching and gathering resources"
+  },
+  "mcq2|distribution and promotion increase the reach of digital content.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which of the following is not a key step in creating digital content?|editing||planning||researching||sleeping": {
+    "ans": "Sleeping"
+  },
+  "mcq2|what is the main purpose of a license?|to allow others to use a work under certain conditions||to delete old content||to hide ownership||to increase file size": {
+    "ans": "To allow others to use a work under certain conditions"
+  },
+  "mcq2|which creative commons license allows use only for non-commercial purposes?|cc by||cc by-nc||cc by-nd||cc by-sa": {
+    "ans": "CC BY-NC"
+  },
+  "mcq2|public domain works can be used freely without permission.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what is the purpose of adding captions to videos?|to add background music||to ensure accessibility||to make the video longer||to remove audio": {
+    "ans": "To ensure accessibility"
+  },
+  "mcq2|phishing is a method of system hardware failure.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|a firewall’s main function is to:|block all internet access||filter and control network traffic||increase download speed||manage printer settings": {
+    "ans": "Filter and control network traffic"
+  },
+  "mcq2|the best password example is:|123456||mihretu1990||password123||sun!river#93": {
+    "ans": "Sun!River#93"
   }
 }
