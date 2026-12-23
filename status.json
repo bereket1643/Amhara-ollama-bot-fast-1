@@ -1,8 +1,8 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-23T09:14:21.428Z",
-  "updatedAt": "2026-12-23T11:03:34.373Z",
-  "running": true,
+  "updatedAt": "2026-12-23T11:03:36.138Z",
+  "running": false,
   "model": "qwen2.5:3b",
   "ollamaPreflightSec": 2.9,
   "courses": [
@@ -29,5 +29,6 @@
       "skipped": 0,
       "error": ""
     }
-  ]
+  ],
+  "finishedAt": "2026-12-23T11:03:36.138Z"
 }
