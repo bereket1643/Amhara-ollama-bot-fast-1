@@ -1,50 +1,23 @@
 {
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
-  "startedAt": "2026-12-23T20:45:02.779Z",
-  "updatedAt": "2026-12-23T20:45:30.234Z",
-  "running": false,
+  "startedAt": "2026-12-23T20:53:38.481Z",
+  "updatedAt": "2026-12-23T20:53:38.481Z",
+  "running": true,
   "currentStudent": "",
-  "currentStep": "Completed",
-  "aiPreflightSec": 2.8,
+  "currentStep": "Starting...",
+  "aiPreflightSec": 3.1,
   "courses": [
     "2"
   ],
   "totalStudents": 1,
-  "completedStudents": 1,
+  "completedStudents": 0,
   "cacheSize": 1489,
   "gitWarnings": [],
   "logs": [
-    "[20:44:59] HYBRID FAST BOT | Mode: LIVE | Concurrency: 8 | Courses: 2 | Students: 1",
-    "[20:44:59] AI Engine Pool -> APIs: [none] | Fallback: Ollama (qwen2.5:3b)",
-    "[20:45:02] AI preflight OK (2.8s): {\"a\":[4]}",
-    "[20:45:04] === S1/1 (motta_sec800_@gmail.com) ===",
-    "[20:45:04] [ERR] (node:2697) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification. (Use `node --trace-warnings ...` to show where the warning was created)",
-    "[20:45:09] Login OK (sesskey: found)",
-    "[20:45:12] [Course 2] R1 Pass 1: 121 note(s) (x8)...",
-    "[20:45:29] [OK] Pushed progress to main (motta_sec800_@gmail.com-c2)",
-    "[20:45:30] [OK] Pushed progress to main (motta_sec800_@gmail.com)"
+    "[20:53:35] HYBRID FAST BOT | Mode: LIVE | Concurrency: 8 | Courses: 2 | Students: 1",
+    "[20:53:35] AI Engine Pool -> APIs: [none] | Fallback: Ollama (qwen2.5:3b)",
+    "[20:53:38] AI preflight OK (3.1s): {\"a\":[4]}"
   ],
-  "results": [
-    {
-      "student": "motta_sec800_@gmail.com",
-      "ok": true,
-      "durationSec": 25,
-      "notesDone": 121,
-      "quizzesDone": 0,
-      "questionsAnswered": 0,
-      "cacheHits": 0,
-      "apiCalls": 0,
-      "ollamaCalls": 0,
-      "lastEngine": "",
-      "fallbackGuesses": 0,
-      "unsupported": 0,
-      "skipped": 0,
-      "certs": {
-        "2": "LOCKED"
-      },
-      "error": ""
-    }
-  ],
-  "finishedAt": "2026-12-23T20:45:30.234Z"
+  "results": []
 }
