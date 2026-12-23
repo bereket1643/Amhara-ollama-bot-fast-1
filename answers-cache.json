@@ -3548,5 +3548,8 @@
   },
   "mcq2|which of the following is an acceptable way to share your publication?|all of the above||email attachment||print||usb drive": {
     "ans": "All of the above"
+  },
+  "mcq2|images in digital content are used to:|enhance comprehension and grab attention||increase file size||reduce readability||replace all text": {
+    "ans": "Enhance comprehension and grab attention"
   }
 }
