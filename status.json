@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-23T12:11:07.845Z",
-  "updatedAt": "2026-12-23T12:52:09.409Z",
+  "updatedAt": "2026-12-23T12:53:09.409Z",
   "running": true,
   "currentStudent": "motta_sec974_@gmail.com",
   "currentStep": "Course 2...",
@@ -149,7 +149,9 @@
     "[12:51:19] Submitted quiz: M4 Session 2 Self-check Quiz",
     "[12:51:19] [Course 2] Quiz: M4 Session 3 Self-check Quiz",
     "[12:51:35] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3182243&cmid=1285 -> UND_ERR_CONNECT_TIMEOUT",
-    "[12:52:05] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3182243&cmid=1285&page=3 -> UND_ERR_CONNECT_TIMEOUT"
+    "[12:52:05] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3182243&cmid=1285&page=3 -> UND_ERR_CONNECT_TIMEOUT",
+    "[12:52:51] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=1285 -> UND_ERR_CONNECT_TIMEOUT",
+    "[12:53:08] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=1285 -> UND_ERR_CONNECT_TIMEOUT"
   ],
   "results": []
 }
