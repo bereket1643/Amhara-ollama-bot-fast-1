@@ -3518,5 +3518,14 @@
   },
   "mcq2|after inserting an image, which handle helps resize proportionally?|bottom-center handle||corner handle||green rotation handle||top-left handle": {
     "ans": "Corner handle"
+  },
+  "mcq2|wrapping text improves layout and readability.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|every digital content piece you create belongs to you.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which font is recommended for readability in publications?|arial||comic sans||curlz mt||papyrus": {
+    "ans": "Arial"
   }
 }
