@@ -1,10 +1,10 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-23T12:11:07.845Z",
-  "updatedAt": "2026-12-23T13:54:19.112Z",
-  "running": true,
-  "currentStudent": "motta_sec974_@gmail.com",
-  "currentStep": "Course 2...",
+  "updatedAt": "2026-12-23T13:54:20.337Z",
+  "running": false,
+  "currentStudent": "",
+  "currentStep": "Completed",
   "model": "qwen2.5:3b",
   "ollamaPreflightSec": 2.7,
   "courses": [
@@ -15,7 +15,6 @@
   "cacheSize": 1315,
   "gitWarnings": [],
   "logs": [
-    "[12:12:38] [Course 2] Quiz: M2 Session 2 Self-check Quiz",
     "[12:12:40] [Course 2] Quiz: M2 Session 3 Self-check Quiz",
     "[12:12:43] [Course 2] Quiz: M2 Session 4 Self-check Quiz",
     "[12:12:46] [Course 2] Quiz: M2 Session 5 Self-check Quiz",
@@ -264,7 +263,8 @@
     "[13:54:04] Submitted quiz: Final Assessment Quiz",
     "[13:54:11] [Course 2] R3 Pass 2: processing 1 note(s) (x8)...",
     "[13:54:17] [Course 2] Certificate is OPEN!",
-    "[13:54:19] [OK] Pushed answers-cache.json & status.json to main (motta_sec974_@gmail.com-c2)"
+    "[13:54:19] [OK] Pushed answers-cache.json & status.json to main (motta_sec974_@gmail.com-c2)",
+    "[13:54:20] [OK] Pushed answers-cache.json & status.json to main (motta_sec974_@gmail.com)"
   ],
   "results": [
     {
@@ -284,5 +284,6 @@
       },
       "error": ""
     }
-  ]
+  ],
+  "finishedAt": "2026-12-23T13:54:20.337Z"
 }
