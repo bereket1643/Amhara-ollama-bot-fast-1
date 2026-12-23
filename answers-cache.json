@@ -3935,5 +3935,31 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|you see a blue screen error on your computer. what does it indicate?|critical system error||internet problem||printer issue||sound problem": {
+    "ans": "Critical system error"
+  },
+  "mcq2|student logs into google classroom but cannot see assignments. what is the most likely issue?|device battery is full||internet is too fast||keyboard is faulty||printer is disconnected||wrong email account or class not joined": {
+    "ans": "Wrong email account or class not joined"
+  },
+  "chk2|usb port headphone jack camera|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|you want to make text bold in word. which shortcut do you use?|ctrl + b||ctrl + i||ctrl + p||ctrl + u": {
+    "ans": "Ctrl + B"
+  },
+  "mcq2|which is responsible ai use?|copying answers||ignoring errors||sharing passwords||verifying results": {
+    "ans": "Ignoring errors"
+  },
+  "mcq2|which windows feature allows quick access to applications?|control panel||desktop background||recycle bin||taskbar": {
+    "ans": "Taskbar"
+  },
+  "mcq2|you collaborate online. what is main benefit?|delay||offline only||real-time work||slow sharing": {
+    "ans": "Real-time work"
+  },
+  "mcq2|your computer suddenly shuts down after running for some time. what is the most likely cause?|brightness setting||keyboard failure||low volume||overheating": {
+    "ans": "Overheating"
   }
 }
