@@ -4087,5 +4087,23 @@
   },
   "mcq2|what is the purpose of page guides in publisher?|to add sound||to convert text to video||to delete templates||to help align objects": {
     "ans": "To help align objects"
+  },
+  "mcq2|accessibility ensures content is usable by people with different abilities.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which tool is used to record and edit audio content?|audacity||canva||clipchamp||google docs": {
+    "ans": "Audacity"
+  },
+  "mcq2|cc by-nd allows modifications to the original work.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|why is timing important in promoting content?|to apply filters||to avoid editing||to reach the audience when most active||to reduce file size": {
+    "ans": "To reach the audience when most active"
+  },
+  "mcq2|editing content improves clarity and engagement.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what should you do when in doubt about using someone else’s digital content?|compress the file||create your own original content||remove attribution||use it freely": {
+    "ans": "Create your own original content"
   }
 }
