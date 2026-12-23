@@ -4315,5 +4315,14 @@
   },
   "mcq2|when planning the contact information section of your portfolio, what strategic decisions should you make to ensure professionalism and accessibility, and what evidence supports these choices?|only include your phone number and ignore online platforms.||provide a professional email address, links to platforms like linkedin and github, and a contact form for easy communication.||use a casual email address and avoid including professional platform links.||use only a contact form and omit email and platform links.": {
     "ans": "Provide a professional email address, links to platforms like LinkedIn and GitHub, and a contact form for easy communication."
+  },
+  "mcq2|a user sets the same password for all financial apps. what is the main risk?|faster login||if one account is hacked, all accounts are compromised||improved security||reduced storage": {
+    "ans": "If one account is hacked, all accounts are compromised"
+  },
+  "mcq2|suppose you are guiding someone to create a resume using canva for the first time. how would you strategically plan the process to ensure all essential information is included and the resume is tailored to the job application?|choose a template, customize it by replacing all placeholder text with personal details such as full name, job title, contact info, summary, and education, and ensure the style matches the job type.||only add a summary and leave other sections blank.||select a template, fill in only the name, and submit.||use the default template without any changes.": {
+    "ans": "Choose a template, customize it by replacing all placeholder text with personal details such as full name, job title, contact info, summary, and education, and ensure the style matches the job type."
+  },
+  "mcq2|you are tasked with customizing a freelance resume for a client who has experience in web design and digital training. which approach would best showcase their skills and services in a way that requires strategic thinking and planning?|focus on unrelated part-time jobs.||highlight practical, creative, and client-oriented skills, include design and coding projects, and provide clear examples of services offered.||list only their educational background.||only mention awards and scholarships.": {
+    "ans": "Highlight practical, creative, and client-oriented skills, include design and coding projects, and provide clear examples of services offered."
   }
 }
