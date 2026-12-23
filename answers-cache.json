@@ -4009,5 +4009,59 @@
   },
   "mcq2|print(bool(0))|error||false||none||true": {
     "ans": "True"
+  },
+  "mcq2|a company wants to ensure secure access to its financial systems for employees. which method is most secure?|no password||shared passwords||simple pin only||two-factor authentication (2fa)": {
+    "ans": "Two-factor authentication (2FA)"
+  },
+  "mcq2|a startup wants to scale quickly and accept payments from international customers. which solution is most appropriate?|cash payments only||digital payment platforms with online gateways||manual record keeping||paper based transactions": {
+    "ans": "Digital payment platforms with online gateways"
+  },
+  "mcq2|given the rise of digital job platforms like upwork, fiverr, peopleperhour, and toptal, how would you strategically create a mock profile to maximize your chances of attracting clients for freelance work in a competitive market?|focus on a specific skill set, write a clear service listing (gig), and highlight relevant work samples to demonstrate expertise.||leave your profile incomplete and wait for clients to contact you.||list as many unrelated skills as possible to appeal to a wider audience.||use generic descriptions and avoid mentioning any specific achievements.": {
+    "ans": "Focus on a specific skill set, write a clear service listing (gig), and highlight relevant work samples to demonstrate expertise."
+  },
+  "mcq2|given the tips for learners, devise a plan for a beginner freelancer to build confidence and reviews before moving to more competitive platforms. justify your approach.|begin with toptal to access top-tier clients immediately.||begin with upwork without any prior experience or reviews.||start with fiverr to build confidence and collect reviews, then move to upwork or peopleperhour with experience.||start with peopleperhour for long-term contracts only.": {
+    "ans": "Start with Fiverr to build confidence and collect reviews, then move to Upwork or PeoplePerHour with experience."
+  },
+  "mcq2|imagine you are preparing an academic cv for a graduate program application. which of the following strategies would best demonstrate your ability to reason and plan the structure of your cv to highlight your academic strengths?|create sections such as education, academic projects, and coursework, and include research papers relevant to your field.||focus solely on your volunteer work outside of academics.||list only your hobbies and interests.||only list your work experience and ignore academic achievements.": {
+    "ans": "Create sections such as Education, Academic Projects, and Coursework, and include research papers relevant to your field."
+  },
+  "mcq2|you are tasked with creating a resume for a job application. using strategic planning, which sections should you prioritize at the beginning, and what is the reasoning behind this order?|education and research, because academic background is always prioritized.||portfolio/projects, because creative work is most important.||professional experience and achievements, because employers want to see relevant work and accomplishments first.||skills and services, because general abilities are most relevant.": {
+    "ans": "Professional Experience and Achievements, because employers want to see relevant work and accomplishments first."
+  },
+  "mcq2|an html document contains this comment: <!-- this is a secret -->. when you view the page in a browser, where does the comment appear?|as hidden text that becomes visible when you click a button.||at the bottom of the page, inside a special \"comments\" section.||nowhere comments are not rendered on the webpage.||only in the browser s developer console.": {
+    "ans": "Nowhere comments are not rendered on the webpage."
+  },
+  "mcq2|a designer wants the first line of every paragraph to be indented by 20px. which css property achieves this?|margin-left: 20px;||padding-left: 20px;||text-align: indent;||text-indent: 20px;": {
+    "ans": "text-indent: 20px;"
+  },
+  "mcq2|a php script receives a form submission. the code $name = $_post['name']; works, but when you try echo $name; (capital n), the variable is empty. why?|$_post does not contain the value.||php variables are case-sensitive.||the form used method=\"get\".||you must use $name and $name interchangeably.": {
+    "ans": "PHP variables are case-sensitive."
+  },
+  "mcq2|a function calculate($a, $b) returns the sum. you call echo calculate(5); but get an error. what is the problem?|php does not allow functions to return values.||the function expects two arguments, but only one is provided.||the function returns a string instead of a number.||you must use print instead of echo.": {
+    "ans": "The function expects two arguments, but only one is provided."
+  },
+  "mcq2|you are creating a navigation bar using an unordered list. each list item contains a link. to make the navigation horizontal and remove bullet points, you write css. but the links still appear vertically stacked. what is the most likely missing css property?|display: inline; or display: inline-block; on <li>||float: left; on <a>||list-style: none; on the <ul>||position: absolute; on <ul>": {
+    "ans": "display: inline; or display: inline-block; on <li>"
+  },
+  "mcq2|employees in an office cannot access the internet, but one department is still connected. what is the most likely issue?|all computers are infected||full isp failure||misconfigured local network or router issue||power failure in the city": {
+    "ans": "Misconfigured local network or router issue"
+  },
+  "mcq2|an organization studies its workflow before selecting a new system. what is the purpose of this step?|to buy expensive software||to identify gaps before choosing solutions||to reduce internet use||to remove employees": {
+    "ans": "To identify gaps before choosing solutions"
+  },
+  "mcq2|x = [1,2,3]; x.append(4); print(x)|[1,2,3,4]||[1,2,3]||[4,1,2,3]||error": {
+    "ans": "[1,2,3,4]"
+  },
+  "mcq2|a teacher needs to store student names in order and allow duplicates. which structure should be used?|dictionary||list||set||tuple": {
+    "ans": "List"
+  },
+  "mcq2|what is a set used for?|store duplicates||store key-value pairs||store ordered data||store unique values": {
+    "ans": "Store unique values"
+  },
+  "mcq2|import numpy as np; a = np.array([1,2,3]); print(a*2)|[1 2 3 2]||[2 4 6]||[3 4 5]||error": {
+    "ans": "[2 4 6]"
+  },
+  "mcq2|a developer needs a 2x3 matrix of zeros. which code is correct?|np.array(2,3)||np.ones((2,3))||np.range(2,3)||np.zeros((2,3))": {
+    "ans": "np.zeros((2,3))"
   }
 }
