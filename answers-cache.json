@@ -3527,5 +3527,14 @@
   },
   "mcq2|which font is recommended for readability in publications?|arial||comic sans||curlz mt||papyrus": {
     "ans": "Arial"
+  },
+  "mcq2|short and clear messages improve comprehension in digital content.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what does the cc by license allow?|restrict personal use||sell content without acknowledgment||use and modify content with credit to the creator||use content without credit": {
+    "ans": "Use and modify content with credit to the creator"
+  },
+  "mcq2|before printing, you should always:|add random images||export as jpg||review spelling and layout||save in notepad": {
+    "ans": "Review spelling and layout"
   }
 }
