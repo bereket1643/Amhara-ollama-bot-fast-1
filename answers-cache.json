@@ -3506,5 +3506,17 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|wrapping text around an image allows you to:|align text neatly beside the image||change the image color||crop the image||delete text": {
+    "ans": "Align text neatly beside the image"
+  },
+  "mcq2|which file format allows future editing in publisher?|.jpg||.pdf||.png||.pub": {
+    "ans": ".pub"
+  },
+  "mcq2|text-based content includes blogs, social media posts, and emails.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|after inserting an image, which handle helps resize proportionally?|bottom-center handle||corner handle||green rotation handle||top-left handle": {
+    "ans": "Corner handle"
   }
 }
