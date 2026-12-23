@@ -4330,5 +4330,15 @@
   },
   "mcq2|which operator checks equality?|!=||=||==||>": {
     "ans": "=="
+  },
+  "chk2|arrange the following steps in the correct order for securely connecting to a wi-fi network. drag and drop the steps into the correct sequence. open your device’s wi-fi settings. scan for available networks. enter the password. check for the lock icon (security). confirm the connection. select the correct network name (ssid). turn on wi-fi.|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "chk2|match network devices to their correct function. write the letter of the correct device next to each description.|flag question": {
+    "ans": [
+      "Flag question"
+    ]
   }
 }
