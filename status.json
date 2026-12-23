@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T20:53:38.481Z",
-  "updatedAt": "2026-12-23T20:54:04.897Z",
+  "updatedAt": "2026-12-23T20:54:06.463Z",
   "running": true,
   "currentStudent": "motta_sec800_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -11,7 +11,7 @@
     "2"
   ],
   "totalStudents": 1,
-  "completedStudents": 0,
+  "completedStudents": 1,
   "cacheSize": 1489,
   "gitWarnings": [],
   "logs": [
@@ -21,7 +21,28 @@
     "[20:53:40] === S1/1 (motta_sec800_@gmail.com) ===",
     "[20:53:40] [ERR] (node:2392) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification. (Use `node --trace-warnings ...` to show where the warning was created)",
     "[20:53:45] Login OK (sesskey: found)",
-    "[20:53:50] [Course 2] R1 Pass 1: 121 note(s) (x8)..."
+    "[20:53:50] [Course 2] R1 Pass 1: 121 note(s) (x8)...",
+    "[20:54:06] [OK] Pushed progress to main (motta_sec800_@gmail.com-c2)"
   ],
-  "results": []
+  "results": [
+    {
+      "student": "motta_sec800_@gmail.com",
+      "ok": true,
+      "durationSec": 26,
+      "notesDone": 121,
+      "quizzesDone": 0,
+      "questionsAnswered": 0,
+      "cacheHits": 0,
+      "apiCalls": 0,
+      "ollamaCalls": 0,
+      "lastEngine": "",
+      "fallbackGuesses": 0,
+      "unsupported": 0,
+      "skipped": 0,
+      "certs": {
+        "2": "LOCKED"
+      },
+      "error": ""
+    }
+  ]
 }
