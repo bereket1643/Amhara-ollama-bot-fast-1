@@ -3867,5 +3867,73 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|you receive a message asking for your password from an unknown sender. what should you do?|ignore or delete the message||post it online||reply with your details||share it immediately": {
+    "ans": "Ignore or delete the message"
+  },
+  "mcq2|you accidentally closed your document without saving. what should you have used?|copy||delete||print||save as": {
+    "ans": "Save As"
+  },
+  "mcq2|your keyboard stops working suddenly. what should you check first?|display settings||network connection||physical connection||speaker settings": {
+    "ans": "Physical connection"
+  },
+  "mcq2|you need to find all pdf files, what should you type in search?|*.pdf||file||name||type all": {
+    "ans": "*.pdf"
+  },
+  "mcq2|which of the following is considered personal data?|favorite movie||hobby||phone number||school name": {
+    "ans": "Phone number"
+  },
+  "mcq2|you are using excel and want to find the highest value. which function do you use?|=average()||=max()||=min()||=sum()": {
+    "ans": "=MAX()"
+  },
+  "mcq2|you press windows + e, what happens?|file deletes||file explorer opens||internet opens||screen locks": {
+    "ans": "File Explorer opens"
+  },
+  "mcq2|correct order for installing software|accept license → download file → run installer → click finish||click finish → download file → run installer → accept license||download file → run installer → accept license → click finish||run installer → download file → accept license → click finish": {
+    "ans": "Accept license → Download file → Run installer → Click Finish"
+  },
+  "mcq2|student wants to access a web-based tool (google classroom). what is the correct sequence of steps?|download app → open file → send email → log in||log in → open browser → type url → download app||open browser → type url → log in → access dashboard||open dashboard → create account → install software → search||type url → turn off internet → open browser → log in": {
+    "ans": "Open browser → Type URL → Log in → Access dashboard"
+  },
+  "mcq2|your laptop becomes very hot and the fan runs loudly. what should you do first?|continue working||install new software||restart repeatedly||turn off and allow it to cool": {
+    "ans": "Turn off and allow it to cool"
+  },
+  "mcq2|you want to print your document. which option do you select?|edit||open||print||save": {
+    "ans": "Print"
+  },
+  "mcq2|why are specialized digital tools more effective than general-purpose tools in professional fields?|they are cheaper||they are easier to install||they do not require internet||they perform specific tasks more accurately and efficiently||they replace human workers completely": {
+    "ans": "They perform specific tasks more accurately and efficiently"
+  },
+  "mcq2|which of the following is a cybercrime?|hacking accounts without permission||posting photos||sending emails||using search engines": {
+    "ans": "Hacking accounts without permission"
+  },
+  "mcq2|your file is too big for email. what should you do?|delete it||rename file||restart pc||upload to cloud and share link": {
+    "ans": "Upload to cloud and share link"
+  },
+  "mcq2|you type full long questions and get poor results, what should you do for next search?|use caps||use keywords||use numbers||use symbols": {
+    "ans": "Use keywords"
+  },
+  "mcq2|you want to communicate with many people publicly. which platform?|email||folder||social media||usb": {
+    "ans": "Social media"
+  },
+  "mcq2|student wants to translate a document quickly. which tool is best?|excel||google translate||paint||powerpoint": {
+    "ans": "Google Translate"
+  },
+  "mcq2|you accidentally deleted a file. where should you check first to recover the deleted file?|control panel||desktop||downloads folder||recycle bin": {
+    "ans": "Recycle Bin"
+  },
+  "mcq2|you download an app from an unknown website. what is the risk?|better performance||faster internet||malware infection||more storage": {
+    "ans": "Malware infection"
+  },
+  "mcq2|you are working on powerpoint and want to apply a design theme. which tab do you use?|design||home||insert||review": {
+    "ans": "Design"
+  },
+  "mcq2|which combination correctly pairs a device with its primary function?|microphone → output||monitor → output||printer → input||ssd → processing": {
+    "ans": "Monitor → Output"
+  },
+  "chk2|word excel powerpoint|flag question": {
+    "ans": [
+      "Flag question"
+    ]
   }
 }
