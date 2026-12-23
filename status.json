@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-23T12:11:07.845Z",
-  "updatedAt": "2026-12-23T13:02:09.412Z",
+  "updatedAt": "2026-12-23T13:03:09.412Z",
   "running": true,
   "currentStudent": "motta_sec974_@gmail.com",
   "currentStep": "Course 2...",
@@ -167,7 +167,13 @@
     "[12:59:04] [Course 2] Quiz: M5 Session 1 Self Check Quiz",
     "[13:00:24] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=1439 -> UND_ERR_CONNECT_TIMEOUT",
     "[13:01:35] Submitted quiz: M5 Session 1 Self Check Quiz",
-    "[13:01:35] [Course 2] Quiz: M5 Session 2 Self Check Quiz"
+    "[13:01:35] [Course 2] Quiz: M5 Session 2 Self Check Quiz",
+    "[13:02:16] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3184311&cmid=683&page=1 -> UND_ERR_CONNECT_TIMEOUT",
+    "[13:02:32] [WARN] [Retry 2/3 in 2s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3184311&cmid=683&page=1 -> This operation was aborted",
+    "[13:02:44] [WARN] Quiz error (M5 Session 2 Self Check Quiz): fetch failed (UND_ERR_CONNECT_TIMEOUT) at https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3184311&cmid=683&page=1",
+    "[13:02:44] [Course 2] Quiz: M5 Session 3 Self Checck Quiz",
+    "[13:02:45] [Course 2] Quiz: Module 5: Knowledge Assessment Quiz",
+    "[13:03:00] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/view.php?id=2053 -> This operation was aborted"
   ],
   "results": []
 }
