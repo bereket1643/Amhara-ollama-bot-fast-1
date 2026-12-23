@@ -3556,5 +3556,11 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|which of the following is considered interactive media?|blog post||photograph||podcast||quiz or game": {
+    "ans": "Quiz or game"
+  },
+  "mcq2|interactive media encourages:|active participation and feedback||copying text only||ignoring content||passive reading": {
+    "ans": "Active participation and feedback"
   }
 }
