@@ -4228,5 +4228,32 @@
   },
   "mcq2|which is an example of a distributed vcs?|git||livewire||rcs||svn": {
     "ans": "Git"
+  },
+  "mcq2|which environment allows coding without installation?|binary mode||cloud-based environment||offline only||textbook environment": {
+    "ans": "Cloud-based environment"
+  },
+  "mcq2|debugging helps a programmer to:|format a storage device||identify and fix errors in code||improve internet speed||install new software": {
+    "ans": "Identify and fix errors in code"
+  },
+  "mcq2|which is an example of a cloud-based coding environment?|chrome offline page||file explorer||github codespaces||ms paint": {
+    "ans": "GitHub Codespaces"
+  },
+  "mcq2|which office suite is open-source?|google docs enterprise||libreoffice||microsoft office||wps premium": {
+    "ans": "LibreOffice"
+  },
+  "mcq2|which approach combines development and operations for continuous delivery?|devops||linear model||spiral||waterfall": {
+    "ans": "DevOps"
+  },
+  "mcq2|which process submits your code for review before merging?|pull request||push||reboot||render": {
+    "ans": "Pull Request"
+  },
+  "mcq2|version control is used to:|control internet speed||delete all code||slow down development||track and manage changes to code": {
+    "ans": "Track and manage changes to code"
+  },
+  "mcq2|which sdlc method focuses on reducing waste?|lean||scrum||spiral||waterfall": {
+    "ans": "Lean"
+  },
+  "mcq2|which of the following best describes system software?|software created only for mobile phones||software for entertainment only||software that runs core computer functions||software used to edit videos": {
+    "ans": "Software that runs core computer functions"
   }
 }
