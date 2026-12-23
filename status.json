@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-23T14:38:44.341Z",
-  "updatedAt": "2026-12-23T14:41:45.828Z",
+  "updatedAt": "2026-12-23T14:42:01.126Z",
   "running": true,
   "currentStudent": "motta_sec362_@gmail.com",
   "currentStep": "Course 3...",
@@ -73,7 +73,20 @@
     "[14:41:42] [Course 3] Quiz: Module 4 - Session 2 Self-check Quiz",
     "[14:41:43] [Course 3] Quiz: Module 4 - Session 3 Self-check Quiz",
     "[14:41:44] [Course 3] Quiz: Module 4 Knowledge Assessment Quiz",
-    "[14:41:45] [Course 3] Quiz: Module 5 - Session 1 Self-check Quiz"
+    "[14:41:45] [Course 3] Quiz: Module 5 - Session 1 Self-check Quiz",
+    "[14:41:47] [Course 3] Quiz: Module 5 - Session 2 Self-check Quiz",
+    "[14:41:47] [Course 3] Quiz: Module 5 - Session 3 Self-check Quiz",
+    "[14:41:48] [Course 3] Quiz: Module 5 - Session 4 Self-check Quiz",
+    "[14:41:49] [Course 3] Quiz: Module 5 Knowledge Assessment Quiz",
+    "[14:41:50] [Course 3] Quiz: Module 6 - Session 1 Self-check Quiz",
+    "[14:41:51] [Course 3] Quiz: Module 6 - Session 2 Self-check Quiz",
+    "[14:41:52] [Course 3] Quiz: Module 6 Knowledge Assessment Quiz",
+    "[14:41:53] [Course 3] Quiz: Module 7 - Session 1 Self-check Quiz",
+    "[14:41:54] [Course 3] Quiz: Module 7 - Session 2 Self-check Quiz",
+    "[14:41:55] [Course 3] Quiz: Module 7 - Session 3 Self-check Quiz",
+    "[14:41:56] [Course 3] Quiz: Module 7 Knowledge Assessment Quiz",
+    "[14:41:57] [Course 3] Quiz: Final Assessment Quiz",
+    "[14:42:01] [Course 3] Certificate is OPEN!"
   ],
   "results": []
 }
