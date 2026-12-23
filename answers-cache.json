@@ -4481,5 +4481,17 @@
   },
   "mcq2|a software company wants to ensure their application works on windows, linux, and macos systems. what should developers consider during development?|cross-platform compatibility||file extensions only||hardware size||screen brightness": {
     "ans": "Cross-platform compatibility"
+  },
+  "mcq2|evaluate the significance of global reach in the gig economy for freelancers in developing countries. use evidence from the concept to support your answer.|global reach allows freelancers in developing countries to access clients worldwide, increasing opportunities and earning potential.||global reach decreases the number of available projects for freelancers.||global reach makes it harder for freelancers to communicate with clients.||global reach restricts freelancers to local clients only.": {
+    "ans": "Global reach allows freelancers in developing countries to access clients worldwide, increasing opportunities and earning potential."
+  },
+  "mcq2|a digital entrepreneur in ethiopia wants to use paypal for receiving payments from international clients. considering the limitations mentioned, what strategic actions should they take to ensure secure and convenient transactions? provide evidence and reasoning for your answer.|avoid digital payment systems altogether and rely on cash payments.||ignore the limitations and proceed with paypal for all transactions.||research alternative payment systems that offer full functionality in ethiopia and use paypal only where possible.||use paypal exclusively for local transactions.": {
+    "ans": "Research alternative payment systems that offer full functionality in Ethiopia and use PayPal only where possible."
+  },
+  "mcq2|a learner skilled in digital art wants to maximize passive income by selling custom illustrations globally without worrying about shipping. which type of product and platform combination would be most effective, and what reasoning supports your choice?|digital products on etsy, because they can be sold globally and require no shipping.||e-books on patreon, because patreon is mainly for memberships.||physical products on amazon, because amazon has a global marketplace.||templates on shopify, because shopify is only for personal online stores.": {
+    "ans": "Digital products on Etsy, because they can be sold globally and require no shipping."
+  },
+  "mcq2|a client wants a \"news\" section on their homepage where the most recent three blog posts automatically appear, with title and excerpt. they do not want to manually update this section each time. which wordpress feature should you use?|create static pages for each news item.||install an e-commerce plugin.||set the homepage to display a \"posts page\" and use a wp_query loop or a recent posts widget.||use a custom menu and add links manually.": {
+    "ans": "Set the homepage to display a \"Posts page\" and use a WP_Query loop or a recent posts widget."
   }
 }
