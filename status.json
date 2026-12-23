@@ -2,10 +2,10 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T20:53:38.481Z",
-  "updatedAt": "2026-12-23T20:53:38.481Z",
+  "updatedAt": "2026-12-23T20:54:04.897Z",
   "running": true,
-  "currentStudent": "",
-  "currentStep": "Starting...",
+  "currentStudent": "motta_sec800_@gmail.com",
+  "currentStep": "Course 2 (AI)...",
   "aiPreflightSec": 3.1,
   "courses": [
     "2"
@@ -17,7 +17,11 @@
   "logs": [
     "[20:53:35] HYBRID FAST BOT | Mode: LIVE | Concurrency: 8 | Courses: 2 | Students: 1",
     "[20:53:35] AI Engine Pool -> APIs: [none] | Fallback: Ollama (qwen2.5:3b)",
-    "[20:53:38] AI preflight OK (3.1s): {\"a\":[4]}"
+    "[20:53:38] AI preflight OK (3.1s): {\"a\":[4]}",
+    "[20:53:40] === S1/1 (motta_sec800_@gmail.com) ===",
+    "[20:53:40] [ERR] (node:2392) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification. (Use `node --trace-warnings ...` to show where the warning was created)",
+    "[20:53:45] Login OK (sesskey: found)",
+    "[20:53:50] [Course 2] R1 Pass 1: 121 note(s) (x8)..."
   ],
   "results": []
 }
