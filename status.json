@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T11:04:54.718Z",
-  "updatedAt": "2026-12-24T12:31:19.634Z",
+  "updatedAt": "2026-12-24T12:31:21.226Z",
   "running": true,
   "currentStudent": "motta_sec380_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:3b))...",
@@ -13,11 +13,10 @@
     "4"
   ],
   "totalStudents": 1,
-  "completedStudents": 0,
+  "completedStudents": 1,
   "cacheSize": 738,
   "gitWarnings": [],
   "logs": [
-    "[11:29:40] [WARN] [Retry 1/5 in 0.8s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3414149&cmid=1673&page=15 -> UND_ERR_CONNECT_TIMEOUT",
     "[11:29:50] [WARN] [Retry 1/5 in 0.8s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3414456&cmid=1672&page=2 -> UND_ERR_CONNECT_TIMEOUT",
     "[11:29:51] [WARN] [Retry 2/5 in 1.6s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3414149&cmid=1673&page=15 -> UND_ERR_CONNECT_TIMEOUT",
     "[11:30:03] [WARN] [Retry 3/5 in 2.4s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3414149&cmid=1673&page=15 -> UND_ERR_CONNECT_TIMEOUT",
@@ -266,7 +265,30 @@
     "[12:29:13] [Course 4] Quiz: M5-Session 4 Self Check 1 Quiz",
     "[12:29:44] [WARN] [Retry 1/5 in 0.8s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=771 -> UND_ERR_CONNECT_TIMEOUT",
     "[12:30:24] [WARN] [Retry 1/5 in 0.8s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=771 -> UND_ERR_CONNECT_TIMEOUT",
-    "[12:31:19] Submitted quiz: M5-Session 4 Self Check 1 Quiz"
+    "[12:31:19] Submitted quiz: M5-Session 4 Self Check 1 Quiz",
+    "[12:31:21] [OK] Pushed progress to main (motta_sec380_@gmail.com-c4)"
   ],
-  "results": []
+  "results": [
+    {
+      "student": "motta_sec380_@gmail.com",
+      "ok": true,
+      "durationSec": 5185,
+      "notesDone": 1046,
+      "quizzesDone": 46,
+      "questionsAnswered": 744,
+      "cacheHits": 23,
+      "apiCalls": 0,
+      "ollamaCalls": 708,
+      "lastEngine": "OLLAMA (qwen2.5:3b)",
+      "fallbackGuesses": 0,
+      "unsupported": 2,
+      "skipped": 0,
+      "certs": {
+        "2": "LOCKED",
+        "3": "OPEN",
+        "4": "LOCKED"
+      },
+      "error": ""
+    }
+  ]
 }
