@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T14:17:59.905Z",
-  "updatedAt": "2026-12-24T14:22:40.677Z",
+  "updatedAt": "2026-12-24T14:22:42.115Z",
   "running": true,
   "currentStudent": "motta_sec500_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -11,7 +11,7 @@
     "2"
   ],
   "totalStudents": 1,
-  "completedStudents": 0,
+  "completedStudents": 1,
   "cacheSize": 821,
   "gitWarnings": [],
   "logs": [
@@ -64,7 +64,28 @@
     "[14:20:18] [Course 2] Still undone sample: Overview Page (/mod/page/view.php?id=1644) | Session 1: Overview Page (/mod/page/view.php?id=10) | 1.1: Basic of digital commun (/mod/page/view.php?id=990)",
     "[14:21:35] [Course 2] R1 Pass 3 scan: 156 total | 121 notes | 0 quizzes | Cert: LOCKED",
     "[14:21:35] [Course 2] R1 Pass 3: 121 note(s) (x12)...",
-    "[14:22:40] [Course 2] R1 Pass 4 scan: 156 total | 0 notes | 0 quizzes | Cert: LOCKED"
+    "[14:22:40] [Course 2] R1 Pass 4 scan: 156 total | 0 notes | 0 quizzes | Cert: LOCKED",
+    "[14:22:42] [OK] Pushed progress to main (motta_sec500_@gmail.com-c2)"
   ],
-  "results": []
+  "results": [
+    {
+      "student": "motta_sec500_@gmail.com",
+      "ok": true,
+      "durationSec": 281,
+      "notesDone": 363,
+      "quizzesDone": 0,
+      "questionsAnswered": 0,
+      "cacheHits": 0,
+      "apiCalls": 0,
+      "ollamaCalls": 0,
+      "lastEngine": "",
+      "fallbackGuesses": 0,
+      "unsupported": 0,
+      "skipped": 0,
+      "certs": {
+        "2": "LOCKED"
+      },
+      "error": ""
+    }
+  ]
 }
