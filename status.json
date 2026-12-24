@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T10:47:47.780Z",
-  "updatedAt": "2026-12-24T10:58:41.396Z",
+  "updatedAt": "2026-12-24T10:58:42.794Z",
   "running": true,
   "currentStudent": "motta_sec382_@gmail.com",
   "currentStep": "Course 4 (AI)...",
@@ -13,7 +13,7 @@
     "4"
   ],
   "totalStudents": 1,
-  "completedStudents": 0,
+  "completedStudents": 1,
   "cacheSize": 17,
   "gitWarnings": [],
   "logs": [
@@ -142,7 +142,30 @@
     "[10:57:51] [Course 4] R1 Pass 3 scan: 121 total | 95 notes | 0 quizzes | Cert: OPEN",
     "[10:57:51] [Course 4] R1 Pass 3: 95 note(s) (x12)...",
     "[10:58:41] [Course 4] R1 Pass 4 scan: 121 total | 0 notes | 0 quizzes | Cert: OPEN",
-    "[10:58:41] [Course 4] Certificate is OPEN!"
+    "[10:58:41] [Course 4] Certificate is OPEN!",
+    "[10:58:42] [OK] Pushed progress to main (motta_sec382_@gmail.com-c4)"
   ],
-  "results": []
+  "results": [
+    {
+      "student": "motta_sec382_@gmail.com",
+      "ok": true,
+      "durationSec": 655,
+      "notesDone": 1053,
+      "quizzesDone": 2,
+      "questionsAnswered": 17,
+      "cacheHits": 0,
+      "apiCalls": 0,
+      "ollamaCalls": 17,
+      "lastEngine": "OLLAMA (qwen2.5:3b)",
+      "fallbackGuesses": 0,
+      "unsupported": 0,
+      "skipped": 0,
+      "certs": {
+        "2": "OPEN",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "error": ""
+    }
+  ]
 }
