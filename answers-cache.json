@@ -1492,5 +1492,731 @@
   },
   "mcq2|you need urgent clarification from your teammate about a client issue. which communication method is best?|email||recorded video message||shared google doc with comments||video call": {
     "ans": "Video call"
+  },
+  "mcq2|how does digital finance promote financial inclusion?|by extending access to underserved and remote areas||by increasing transaction fees||by limiting services to urban customers||by offering services only through physical banks": {
+    "ans": "By extending access to underserved and remote areas"
+  },
+  "mcq2|(dok level 3) imagine you are a beginner on fiverr. how would you strategically set your pricing and package structure to attract clients while building your reputation? choose the best approach.|avoid creating packages and only offer custom quotes.||offer only premium packages to stand out.||set high prices immediately to maximize earnings.||start with lower prices and offer basic packages, gradually increasing as you gain reviews and experience.": {
+    "ans": "Start with lower prices and offer basic packages, gradually increasing as you gain reviews and experience."
+  },
+  "mcq2|noticing an unauthorized transaction in your bank account is important for digital financing security because you should:|delete your banking app||ignore it and hope it resolves itself||report the suspicious activity immediately to your bank||share your account details online": {
+    "ans": "Report the suspicious activity immediately to your bank"
+  },
+  "mcq2|a student writes the following code: let x = 10; x -= 4; document.write(x); what reasoning explains the output?|the value of x is decreased by 4, so the output is 6.||the value of x is divided by 4, so the output is 2.5.||the value of x is increased by 4, so the output is 14.||the value of x is multiplied by 4, so the output is 40.": {
+    "ans": "The value of x is decreased by 4, so the output is 6."
+  },
+  "mcq2|a computer science student wants to offer basic web development services to small businesses. which freelancing platform would be most suitable for professional project contracts and competitive bidding?|fiverr||patreon||tiktok||upwork": {
+    "ans": "Upwork"
+  },
+  "mcq2|if you accidentally enter the wrong account or mobile number during a transaction, what is the recommended action?|add more funds to your account||double-check details before confirming and report errors immediately for reversal||restart your phone||wait for confirmation before retrying": {
+    "ans": "Double-check details before confirming and report errors immediately for reversal"
+  },
+  "mcq2|a freelance graphic designer in ethiopia wants to use paypal to receive payments from a u.s. client. what limitation might they face, and what alternative could they consider?|payoneer is not available in ethiopia; they must use paypal.||paypal functionality may be limited in ethiopia; they could consider using payoneer for international transactions.||paypal is fully functional in ethiopia; no alternative is needed.||there are no limitations; any platform can be used without restrictions.": {
+    "ans": "PayPal functionality may be limited in Ethiopia; they could consider using Payoneer for international transactions."
+  },
+  "mcq2|a business wants to improve its financial accountability and budget management. which feature of digital financing would best support this goal?|automatic record generation and statements||lack of transaction history||manual paperwork and cash payments||unencrypted payment gateways": {
+    "ans": "Automatic record generation and statements"
+  },
+  "mcq2|in digital financing, who typically controls the assets?|central banks||commercial banks||governments||users themselves": {
+    "ans": "Users themselves"
+  },
+  "mcq2|a freelancer wants to work on both short-term tasks and long-term contracts, and prefers a uk-based platform. which platform should they choose and why?|fiverr, because it is easy to start and has strong focus on creative services.||freelancer, because it allows bidding on projects.||peopleperhour, because it offers the option to work on both short-term and long-term contracts and is uk-based.||upwork, because it is one of the largest professional platforms.": {
+    "ans": "PeoplePerHour, because it offers the option to work on both short-term and long-term contracts and is UK-based."
+  },
+  "mcq2|which of the following is a feature of digital payments?|managing bank accounts||paying for goods and services without cash using qr codes, pos, or online platforms||providing microfinance loans||saving money digitally": {
+    "ans": "Paying for goods and services without cash using QR codes, POS, or online platforms"
+  },
+  "mcq2|describe the role of comments in php code and why they are useful for developers.|they are required for the code to execute||they are used to create variables||they help document code and make it easier to understand for others||they make the code run faster": {
+    "ans": "They help document code and make it easier to understand for others"
+  },
+  "mcq2|which of the following is a recommended way to keep your digital finance account secure?|download apps from unofficial sources||ignore transaction alerts||share your pin with friends||use strong passwords": {
+    "ans": "Use strong passwords"
+  },
+  "mcq2|explain how php differs from html and css in terms of its role in web development. use evidence from the text to support your answer.|php is only used for creating static web pages.||php is used for designing graphics.||php provides structure and styling for web pages.||php runs on the server to process data and generate dynamic content, while html structures the page and css handles styling.": {
+    "ans": "PHP runs on the server to process data and generate dynamic content, while HTML structures the page and CSS handles styling."
+  },
+  "mcq2|what is the first step when making a payment using telebirr?|choose payments||confirm the payment with your pin||enter the account number or reference||select the service provider": {
+    "ans": "Select the service provider"
+  },
+  "mcq2|what is digital finance?|accessing and managing financial services through digital technology||exchanging goods and services without money||using physical currency for all transactions||visiting banks to apply for financial services": {
+    "ans": "Accessing and managing financial services through digital technology"
+  },
+  "mcq2|a teacher wants to create a portfolio that includes teaching philosophy, sample lesson plans, and multimedia resources. which platform is recommended for this purpose?|canva||google sites||squarespace||wix": {
+    "ans": "Google Sites"
+  },
+  "mcq2|given the following code snippet,<button id=\"mybutton\" onclick=\"alert('hello!')\">click me</button>. what will happen when the button is clicked?|a message will be displayed||nothing will happen||the button will disappear||the page will reload": {
+    "ans": "A message will be displayed"
+  },
+  "mcq2|why is it important to turn on sms or app notifications for every transaction?|to avoid using the internet||to receive advertisements||to save battery life||to track activity and detect fraud early": {
+    "ans": "To track activity and detect fraud early"
+  },
+  "mcq2|what is one key benefit of digital finance?|it increases the need for paper-based transactions||it limits access to financial services||it offers convenience and accessibility anytime, anywhere||it requires in-person banking": {
+    "ans": "It offers convenience and accessibility anytime, anywhere"
+  },
+  "mcq2|given the example introduction: hi, i m beza tesfaye, an instructional designer with a passion for inclusive digital learning. i specialize in creating accessible online courses that empower diverse learners. my goal is to leverage technology and education to expand opportunities for students in ethiopia and beyond. , which element is most important for showing your unique identity?|including only contact information.||listing only technical skills.||personal passions and career goals.||providing only project outcomes.": {
+    "ans": "Personal passions and career goals."
+  },
+  "mcq2|given the following code, <body bgcolor=#808080>, what will be the background color of the box?|light grey||red||white||yellow": {
+    "ans": "Light grey"
+  },
+  "mcq2|which service is provided by oromia bank and what are its main features?|abol; mobile banking, mobile money / e-wallet, digital payments||ahadu mobile banking; mobile banking, mobile money / e-wallet, digital payments||dashen bank superapp; mobile banking, mobile money / e-wallet, digital payments, digital savings & investment||oroodigital; mobile banking, mobile money / e-wallet, digital payments": {
+    "ans": "Ahadu Mobile Banking; Mobile Banking, Mobile Money / E-wallet, Digital Payments"
+  },
+  "mcq2|what technology feature commonly enhances the security of digital financial transactions?|cash deposits||face-to-face verification only||manual signatures||two-factor authentication and encryption": {
+    "ans": "Two-factor authentication and encryption"
+  },
+  "mcq2|how can you make the \"skills / services\" section of your portfolio easy to scan?|avoid listing any skills.||include only one skill.||use icons or bullet points.||write long paragraphs.": {
+    "ans": "Use icons or bullet points."
+  },
+  "mcq2|given the following code, what is the data type of the variable 'isstudent'? var is student = true;|boolean||number||object||string": {
+    "ans": "Boolean"
+  },
+  "mcq2|a user in ethiopia wants to send and receive money digitally, pay merchants, and save funds using their phone. which service should they use, and what is a typical registration requirement?|ethswitch; register with agent code||mobile banking; register with passport number||mobile money / e-wallets; register with phone number and personal identification||online banking; register with email and password": {
+    "ans": "Mobile Money / E-wallets; register with phone number and personal identification"
+  },
+  "mcq2|if a freelancer has a highly in-demand skill, what is a likely outcome?|their skill will not matter||they can charge higher rates||they will earn less money||they will have fewer opportunities": {
+    "ans": "They can charge higher rates"
+  },
+  "mcq2|given the following html code, <img src=\"pic1.jpg\" alt=\"logo\">what will be displayed on the webpage?|a hyperlink to \"logo.png\"||a video with the title \"logo\"||an audio file named \"logo\"||an image with alternative text \"logo\" if the image cannot be displayed": {
+    "ans": "An image with alternative text \"Logo\" if the image cannot be displayed"
+  },
+  "mcq2|if your bank supports it, what alternative method can you use to access mobile banking?|qr code scanning||using a physical check||ussd codes||visiting a merchant": {
+    "ans": "QR code scanning"
+  },
+  "mcq2|how does javascript enable dynamic updates on a webpage?|by blocking user input.||by changing content or styles instantly without reloading the page.||by encrypting all data on the page.||by saving files to the user's computer.": {
+    "ans": "By changing content or styles instantly without reloading the page."
+  },
+  "mcq2|which of the following is not a method for adding funds to telebirr?|airtime conversion||bank transfer||cash deposit at authorized agents||cryptocurrency transfer": {
+    "ans": "Cash deposit at authorized agents"
+  },
+  "mcq2|how would you apply a background color to an element with the id \"my-id\" using css?|#my-id { background-color: yellow; }||.my-id { background-color: yellow; }||id.my-id { background-color: yellow; }||my-id { background-color: yellow; }": {
+    "ans": "#My-id { background-color: yellow; }"
+  },
+  "mcq2|if a business wants to accept payments from customers worldwide instantly, which digital finance method should they use?|cash on delivery||money orders||online payments||physical bank drafts": {
+    "ans": "Online payments"
+  },
+  "mcq2|strategic thinking: if you are an advanced expert in software development, which platform could open doors to high-paying global clients, and why might this be the best choice for you?|fiverr, because it is ideal for beginners and offers easy entry.||peopleperhour, because it has a larger client pool than toptal.||toptal, because it provides access to top-tier clients and is designed for highly experienced professionals.||upwork, because it does not require any screening process.": {
+    "ans": "Toptal, because it provides access to top-tier clients and is designed for highly experienced professionals."
+  },
+  "mcq2|if a variable in php is named $age and another is named $age, how will php treat them?|as an error||as different variables because php is case-sensitive||as global variables||as the same variable": {
+    "ans": "As different variables because PHP is case-sensitive"
+  },
+  "mcq2|digital financing platforms are mainly used for which of the following activities?|playing games online||reading news articles||sending and receiving money instantly||watching movies": {
+    "ans": "Sending and receiving money instantly"
+  },
+  "mcq2|strategically, why is digital entrepreneurship considered to offer endless opportunities for individuals?|it allows individuals to leverage their skills, creativity, and digital tools to reach global audiences||it is limited to traditional office environments||it only benefits large corporations||it restricts creativity and skill development": {
+    "ans": "It allows individuals to leverage their skills, creativity, and digital tools to reach global audiences"
+  },
+  "mcq2|if you forget the `where` clause when using the `delete` command in sql, what is the described consequence?|all records in the specified table will be deleted.||only the first record will be deleted.||the command will fail to execute.||the command will prompt for confirmation before deleting any records.": {
+    "ans": "All records in the specified table will be deleted."
+  },
+  "mcq2|which step is necessary to receive payments using a business payment platform?|avoid linking any accounts||ignore transaction monitoring||only use cash transactions||register your business on the bank’s platform": {
+    "ans": "Register your business on the bank’s platform"
+  },
+  "mcq2|what is a digital portfolio?|a business card||a physical portfolio||a printed cv||an online collection of work": {
+    "ans": "An online collection of work"
+  },
+  "mcq2|if you want to quickly see a list of all the pages on your site, including their publication status (e.g., published, draft), you should go to:|appearance > background||pages > all pages||posts > all posts||the main dashboard": {
+    "ans": "Pages > All Pages"
+  },
+  "mcq2|which of the following is not listed as an available service for payments & purchases in telebirr?|airtime top-up||movie ticket booking||school fees||utility bills": {
+    "ans": "Airtime top-up"
+  },
+  "mcq2|what is a key advantage of mobile money systems like telebirr?|enables digital transactions, bill payments, and transfers without needing a bank account.||is less safe than carrying cash.||only works for international payments.||requires a bank account for every transaction.": {
+    "ans": "Enables digital transactions, bill payments, and transfers without needing a bank account."
+  },
+  "mcq2|in php, which type of flow control statement would you use to repeat a block of code multiple times?|assignment statements||conditional statements (selection)||jump statements||looping statements (iteration)": {
+    "ans": "Looping Statements (Iteration)"
+  },
+  "mcq2|what is the role of ethswitch in ethiopia’s digital financing ecosystem?|e-wallet service||internet service provider||mobile banking provider||national payment switch": {
+    "ans": "National payment switch"
+  },
+  "mcq2|what is a key advantage of using wix for building a digital portfolio?|it integrates with google drive for easy updates.||it is best for a long-term professional website.||it is best for simple, free, and collaborative portfolios.||it is best for visual storytelling and quick setup.": {
+    "ans": "It is best for visual storytelling and quick setup."
+  },
+  "mcq2|strategically, why might a programmer use the assignment operator x *= y instead of x = x * y in php?|it is less readable||it is more concise and reduces code repetition||it is slower in execution||it performs a different operation": {
+    "ans": "It is more concise and reduces code repetition"
+  },
+  "mcq2|what is one recommended strategy for creating strong passwords for financial apps?|create strong, unique passwords for each financial app||share your password with trusted friends||use simple passwords for easy recall||use the same password for all apps": {
+    "ans": "Create strong, unique passwords for each financial app"
+  },
+  "mcq2|what is one key advantage of a digital portfolio over a printed cv?|it cannot be viewed by employers.||it is dynamic, easy to update, and accessible worldwide.||it is less professional.||it is more expensive to create.": {
+    "ans": "It is dynamic, easy to update, and accessible worldwide."
+  },
+  "mcq2|the main administrative area that you see immediately after logging into wordpress is called the:|dashboard||editor||front page||header": {
+    "ans": "Dashboard"
+  },
+  "mcq2|if a merchant wants to receive payments and manage finances digitally, which type of platform should they use?|business payment platforms||crowdfunding platforms||digital lending platforms||digital savings platforms": {
+    "ans": "Business Payment Platforms"
+  },
+  "mcq2|when creating a gig title on fiverr, which format should you use?|\"best services available here.\"||\"contact me for more information.\"||\"hire me for your business.\"||\"i will [do this] for [client need].\"": {
+    "ans": "\"I will [do this] for [client need].\""
+  },
+  "mcq2|which of the following best describes digital finance?|only in-person banking at traditional banks||the facility, access, and management of financial services through digital technology||the use of paper checks for payments||the use of physical cash for all transactions": {
+    "ans": "The facility, access, and management of financial services through digital technology"
+  },
+  "mcq2|which combination of payment systems and security practices is most suitable for an ethiopian freelancer to receive payments from international clients?|use an unsecured payment system and avoid linking to a bank account.||use only cash transactions and share your card number with clients.||use payoneer for global payments, link it to a secure bank account, enable 2fa, and keep financial details private.||use telebirr without any security measures.": {
+    "ans": "Use Payoneer for global payments, link it to a secure bank account, enable 2FA, and keep financial details private."
+  },
+  "mcq2|what is a good practice after completing a financial transaction on an app or website?|always log out of apps and websites||leave the app open for convenience||save your login information on shared devices||share your login details with others": {
+    "ans": "Always log out of apps and websites"
+  },
+  "mcq2|which feature of the gig economy allows freelancers to decide when, where, and how much they want to work?|competitive entry||flexibility||global reach||skill verification": {
+    "ans": "Flexibility"
+  },
+  "mcq2|the sql command `insert into students (name, email, course) values ('sara ali', 'sara@gmail.com', 'php');` is an example of which sql category?|data control language (dcl)||data definition language (ddl)||data manipulation language (dml)||data query language (dql)": {
+    "ans": "Data Manipulation Language (DML)"
+  },
+  "mcq2|a customer wants to use mobile banking and ussd services from nib international bank. which app should they use?|abol||awash birr||halalpay||nibtera": {
+    "ans": "NIBtera"
+  },
+  "mcq2|which of the following factors increases a freelancer's chances of getting projects?|avoiding communication with clients||building a strong portfolio and client reviews||ignoring client feedback||limiting skills to only one area": {
+    "ans": "Building a strong portfolio and client reviews"
+  },
+  "mcq2|what is a dbms (database management system)?|a graphical tool for designing website layouts||a specific programming language used for data entry||a type of database table structure||software that helps users create, store, manage, and interact with databases": {
+    "ans": "Software that helps users create, store, manage, and interact with databases"
+  },
+  "mcq2|which of the following is not a reason why digital portfolios matter for freelancers?|builds credibility by demonstrating real results and testimonials.||makes you stand out in competitive platforms.||provides a space to highlight lesson plans.||showcases projects and services to attract new clients.": {
+    "ans": "Provides a space to highlight lesson plans."
+  },
+  "mcq2|what is the function of a primary key in a database table?|it is a column (or combination of columns) that uniquely identifies each record in a table.||it is a column that can contain duplicate values to group similar records.||it refers to the primary key in another table to establish a relationship.||it stores descriptive information about the table itself.": {
+    "ans": "It is a column (or combination of columns) that uniquely identifies each record in a table."
+  },
+  "mcq2|which of the following is not a type of digital product mentioned in the material?|clothing||e-books||online courses||templates": {
+    "ans": "Clothing"
+  },
+  "mcq2|what is the key visual difference between the \"edit page\" screen and the \"edit post\" screen in the block editor?|only pages can have images.||only posts can use blocks.||pages have categories, posts do not.||posts have categories and tags, pages do not.": {
+    "ans": "Pages have categories, Posts do not."
+  },
+  "mcq2|what is the primary purpose of a database in web development, as introduced in session 5?|to design the graphical user interface for web applications.||to encrypt sensitive data transmitted over the internet.||to provide a platform for writing php code.||to store and manage large amounts of user information and other data efficiently.": {
+    "ans": "To store and manage large amounts of user information and other data efficiently."
+  },
+  "mcq2|what is the purpose of the \"alt\" attribute in the tag in html?|to change the image size||to embed a video||to link the image to another page||to provide alternative text for an image": {
+    "ans": "To provide alternative text for an image"
+  },
+  "mcq2|strategically, how might a startup use digital financing platforms to support its growth?|by avoiding any digital transactions||by only accepting cash payments for services||by relying solely on traditional bank loans||by using crowdfunding platforms to raise capital and digital investment platforms to manage and track investments": {
+    "ans": "By using crowdfunding platforms to raise capital and digital investment platforms to manage and track investments"
+  },
+  "mcq2|what is the purpose of the sql command `select * from students;`?|to add new student records to the table||to delete all records from the students table||to modify the structure of the students table||to show all records and all columns from the students table": {
+    "ans": "To show all records and all columns from the students table"
+  },
+  "mcq2|what is a common risk associated with using banking apps over public wi-fi?|hackers can access your data.||you may lose your internet connection.||you will receive more advertisements.||your device may overheat.": {
+    "ans": "Hackers can access your data."
+  },
+  "mcq2|which of the following should you avoid to protect your personal information in digital finance?|keep devices updated||share passwords with family||shred or delete old statements||use two-factor authentication": {
+    "ans": "Share passwords with family"
+  },
+  "mcq2|what is the purpose of using phpmyadmin in your php projects?|to design web pages||to easily manage databases||to test html files||to write php code": {
+    "ans": "To easily manage databases"
+  },
+  "mcq2|where in the wordpress admin dashboard would you go to add a new, static section to your website, like an \"about us\" page?|appearance > themes||pages > add new||posts > add new||settings > general": {
+    "ans": "Pages > Add New"
+  },
+  "mcq2|if a bank customer wants to manage accounts, transfer funds, and pay bills using the internet, which digital financing service should they use and what security feature might be required?|ethswitch; physical token||mobile banking; fingerprint scan||mobile money; agent verification||online banking; otp (one-time password)": {
+    "ans": "Online Banking; OTP (one-time password)"
+  },
+  "mcq2|based on the comparison between mobile money and mobile banking, which statement is true?|mobile banking does not require internet access||mobile banking works on basic phones without internet||mobile money can be used without a bank account||mobile money is only offered by banks": {
+    "ans": "Mobile money can be used without a bank account"
+  },
+  "mcq2|which of the following is a benefit of digital financing?|it discourages the use of mobile wallets.||it helps make finance more inclusive, faster, and cost-effective.||it increases reliance on cash.||it makes financial services slower.": {
+    "ans": "It helps make finance more inclusive, faster, and cost-effective."
+  },
+  "mcq2|which category of sql is used for defining or changing the structure of a database, such as creating or deleting tables?|dcl (data control language)||ddl (data definition language)||dml (data manipulation language)||dql (data query language)": {
+    "ans": "DDL (Data Definition Language)"
+  },
+  "mcq2|which platform is provided by ethio telecom and offers mobile money/e-wallet, digital payments, and p2p transfers?|m-pesa||paypal||stripe||telebirr": {
+    "ans": "Telebirr"
+  },
+  "mcq2|which category of sql is used to define or change the structure of a database, such as creating or deleting tables?|dcl (data control language)||ddl (data definition language)||dml (data manipulation language)||dql (data query language)": {
+    "ans": "DDL (Data Definition Language)"
+  },
+  "mcq2|if a customer wants to add funds to their telebirr account using cash, what is the correct sequence of steps?|choose deposit cash from agent, select cash in, enter amount and confirm||enter amount, select cash in, choose deposit cash from agent, confirm||select cash in, choose deposit cash from agent, enter amount and confirm||select cash in, enter amount, choose deposit cash from agent, confirm": {
+    "ans": "Select Cash In, enter amount, choose deposit cash from agent, confirm"
+  },
+  "mcq2|which css selector would you use to style all elements with a specific class name?|class attribute selector||element id selector||tag and class selector||tag name selector": {
+    "ans": "Class attribute selector"
+  },
+  "mcq2|imagine you receive a message asking for your account number and password to 'verify your identity.' based on digital finance safety practices, what should you do and why?|ignore the message and report it as suspicious||provide the information immediately||respond with your pin only||share the information with your family first": {
+    "ans": "Ignore the message and report it as suspicious"
+  },
+  "mcq2|which of the following is a correct way to add javascript code directly inside an html element s attribute?|adding javascript code inside the||placing javascript code in a .js file and linking it||using the onclick attribute in a button tag||writing javascript code inside a css file": {
+    "ans": "Using the onclick attribute in a button tag"
+  },
+  "mcq2|which of the following is not a competency that php with mysql can help achieve?|creating static web pages only||enabling two-step verification||enhancing web security through user authentication||implementing real-time applications": {
+    "ans": "Enabling two-step verification"
+  },
+  "mcq2|which statement about javascript syntax is correct?|a statement can only contain numbers.||comments are required at the end of every statement.||most statements end with a semicolon (;).||statements must always be written in uppercase.": {
+    "ans": "Most statements end with a semicolon (;)."
+  },
+  "mcq2|why is it important to distinguish between symptoms and root causes?|because symptoms are always easy to fix||so, you can ignore system errors||to ensure long-term stability and avoid temporary solutions||to focus only on software updates": {
+    "ans": "To ensure long-term stability and avoid temporary solutions"
+  },
+  "mcq2|peer learning and mentorship mainly contribute to:|accelerated skill development||cloud synchronization||monitoring systems||optimizing hardware": {
+    "ans": "Accelerated skill development"
+  },
+  "mcq2|which of the following is not a common organizational gap?|communication||efficiency||marketing strategy||security": {
+    "ans": "Marketing strategy"
+  },
+  "mcq2|what is the primary function of the pandas library?|data manipulation and analysis||data visualization||machine learning||numerical operations": {
+    "ans": "Data manipulation and analysis"
+  },
+  "mcq2|accessibility tools help:|automate reporting||encrypt data||ensure inclusive use for all employees||monitor network traffic": {
+    "ans": "Ensure inclusive use for all employees"
+  },
+  "mcq2|which function is used to read a csv file in pandas?|pd.import_csv()||pd.load_csv()||pd.read_csv()||pd.write_csv()": {
+    "ans": "pd.read_csv()"
+  },
+  "mcq2|wireshark is primarily used for ________________________.|malware detection||monitoring cloud performance||network traffic analysis||task scheduling": {
+    "ans": "Network traffic analysis"
+  },
+  "mcq2|what is the main purpose of an integrated development environment (ide) in python programming?|to design graphics for web pages||to help write, test, and debug code more efficiently||to store large amounts of data||to translate python code into other programming languages": {
+    "ans": "To help write, test, and debug code more efficiently"
+  },
+  "mcq2|collaboration platforms enhance communication and team coordination.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what is the output of the following code: arr = np.array([40, 30, 20, 60, 50]); print(arr[2])|20||30||50||60": {
+    "ans": "20"
+  },
+  "mcq2|encryption of sensitive data addresses which gap?|communication||efficiency||security||workflow": {
+    "ans": "Security"
+  },
+  "mcq2|what does digital creativity involve?|applying tools flexibly and innovatively to solve problems||avoiding experimentation||memorizing all software features||using technology exactly as instructed": {
+    "ans": "Applying tools flexibly and innovatively to solve problems"
+  },
+  "mcq2|what is a common impact of efficiency gaps?|delays and duplication of tasks||enhanced creativity||faster task completion||stronger security": {
+    "ans": "Delays and duplication of tasks"
+  },
+  "mcq2|which type of digital tool helps reduce repetitive tasks and streamline approvals?|accessibility tools||automation tools||cloud solutions||collaboration platforms": {
+    "ans": "Automation tools"
+  },
+  "mcq2|what does the map() function do in python when used with user input?|applies a function to each item in an iterable||joins two strings||removes items from a list||sorts a list": {
+    "ans": "Applies a function to each item in an iterable"
+  },
+  "mcq2|given arr = np.array([10, 20, 30, 40, 50]), what is the output of print(arr[-1])?|10||20||40||50": {
+    "ans": "50"
+  },
+  "mcq2|why is mapping digital competence important?|to identify strengths and gaps for skill development||to learn one tool only||to reduce collaboration||to replace existing workflows": {
+    "ans": "To identify strengths and gaps for skill development"
+  },
+  "mcq2|which of the following is not a use of pandas?|creating animated plots||data cleaning||handling missing values||joining datasets": {
+    "ans": "Creating animated plots"
+  },
+  "mcq2|what is the main purpose of monitoring systems like nagios or zabbix?|installing software updates automatically||providing real-time visibility, alerts, and performance tracking||replacing it staff||writing code for applications": {
+    "ans": "Providing real-time visibility, alerts, and performance tracking"
+  },
+  "mcq2|suppose you have a list: my_list = [1, 2, 3, 'list', 3.132, 10, 30]. after executing del my_list[5], what will be the new list?|[1, 2, 3, 'list', 10, 30]||[1, 2, 3, 'list', 3.132, 10]||[1, 2, 3, 'list', 3.132, 30]||[1, 2, 3, 'list', 3.132]": {
+    "ans": "[1, 2, 3, 'list', 10, 30]"
+  },
+  "mcq2|using a project management dashboard to clarify responsibilities addresses:|efficiency and communication||hardware issues||malware threats||security": {
+    "ans": "Efficiency and communication"
+  },
+  "mcq2|which python data type would you use to store the value \"alice\"?|boolean||integer||string||tuple": {
+    "ans": "String"
+  },
+  "mcq2|what is the main purpose of a needs analysis in an organization?|to buy the latest technology||to identify gaps and challenges for effective solutions||to reduce employee training||to replace all existing workflows": {
+    "ans": "To identify gaps and challenges for effective solutions"
+  },
+  "mcq2|what is the first step in structured troubleshooting?|implementing the solution||observing and collecting data||restarting all devices||running antivirus scans": {
+    "ans": "Observing and collecting data"
+  },
+  "mcq2|malware, ransomware, and phishing attacks are examples of ________________.|cloud service problems||hardware issues||security threats||software issues": {
+    "ans": "Security threats"
+  },
+  "mcq2|a teacher wants to store student names in order and allow duplicates. which data structure should they use?|dictionary||list||set||tuple": {
+    "ans": "List"
+  },
+  "mcq2|which windows utility shows running processes and cpu usage?|nagios||splunk||task manager||wireshark": {
+    "ans": "Task Manager"
+  },
+  "mcq2|if you need to store a fixed collection of related items that should not change, which data structure should you use?|dictionary||list||set||tuple": {
+    "ans": "Tuple"
+  },
+  "mcq2|give an example of applying digital tools creatively in the workplace____________.|automating task reminders in project management apps||ignoring collaboration platforms||sending the same email repeatedly||writing reports manually without visualization": {
+    "ans": "Automating task reminders in project management apps"
+  },
+  "mcq2|how do you write multi-line comments in python?|# comment||'''comment'''||/* comment */||// comment": {
+    "ans": "// comment"
+  },
+  "mcq2|which is a common software issue?|corrupted files||printer malfunction||unauthorized access||wi-fi outage": {
+    "ans": "Corrupted files"
+  },
+  "mcq2|suppose you want to print all numbers in the set x={1,2,3,4,5,6,7} using a loop. which code would you use?|for i in x: print(i)||for x in i: print(i)||if i in x: print(i)||print(x)": {
+    "ans": "for i in x: print(i)"
+  },
+  "mcq2|creative technology use emphasizes:|avoiding experimentation||exploration, problem-solving, flexibility, and collaboration||memorizing software features||strictly following default settings": {
+    "ans": "Exploration, problem-solving, flexibility, and collaboration"
+  },
+  "mcq2|what does -1 refer to in a numpy array?|the first element||the last element||the middle element||the second element": {
+    "ans": "The last element"
+  },
+  "mcq2|which principle is essential for effective troubleshooting?|focus on symptoms without analysis||ignoring documentation for faster fixes||systematic problem-solving and documenting solutions||trial and error only": {
+    "ans": "Systematic problem-solving and documenting solutions"
+  },
+  "mcq2|what is the correct output when converting the list [5, 6, 7, 8, 2] using np.array()?|(5, 6, 7, 8, 2)||[5 6 7 8 2]||[5, 6, 7, 8, 2]||{5, 6, 7, 8, 2}": {
+    "ans": "[5, 6, 7, 8, 2]"
+  },
+  "mcq2|what is the purpose of the 5 whys technique?|to document errors||to identify the root cause of a problem||to monitor networks||to update software": {
+    "ans": "To identify the root cause of a problem"
+  },
+  "mcq2|what does the colon ( signify in a python function definition?|end of the function||indication of return value||separation of parameters||start of the function body": {
+    "ans": "Indication of return value"
+  },
+  "mcq2|self-assessment and reflection are useful for:|detecting hardware issues||eliminating collaboration tools||ignoring workflow gaps||planning targeted digital growth": {
+    "ans": "Planning targeted digital growth"
+  },
+  "mcq2|what is the output of the following code: fruits = [\"apple\", \"banana\", \"mango\"]; print(fruit)|apple banana mango||apple, banana, mango||fruits||print(fruit)": {
+    "ans": "fruits"
+  },
+  "mcq2|which tool is primarily used for monitoring system-level performance on windows?|event viewer||nagios||splunk||wireshark": {
+    "ans": "Event Viewer"
+  },
+  "mcq2|planning digital skill growth should include:|avoiding reflection||clear goals, resources, practice, and timeline||ignoring current gaps||using one tool repeatedly": {
+    "ans": "Clear goals, resources, practice, and timeline"
+  },
+  "mcq2|which code snippet creates a multidimensional array from three lists?|np.array([1, 9, 3, 10])||np.array([5, 6, 7, 8, 2])||np.array([5, 6, 7, 8])||np.array([[5, 6, 7, 8], [1, 9, 3, 10], [2, 11, 12, 13]])": {
+    "ans": "np.array([[5, 6, 7, 8], [1, 9, 3, 10], [2, 11, 12, 13]])"
+  },
+  "mcq2|experimenting with new features in familiar tools promotes:|digital creativity||resistance to change||security gaps||workflow delays": {
+    "ans": "Digital creativity"
+  },
+  "mcq2|regular updates and user training are part of which strategy?|initial implementation only||needs analysis||optimization of digital tools||workflow mapping": {
+    "ans": "Initial implementation only"
+  },
+  "mcq2|what is the main goal of the data acquisition phase?|to create charts||to delete irrelevant data||to import the data efficiently and correctly||to visualize the data": {
+    "ans": "To import the data efficiently and correctly"
+  },
+  "mcq2|identifying the root cause of a problem ensures long-term stability.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what will be the output of a function that returns the sum of 5 and 3?|3||5||53||8": {
+    "ans": "8"
+  },
+  "mcq2|which step involves separating symptoms from actual faults?|diagnosis||implementation||observation||reflection": {
+    "ans": "Diagnosis"
+  },
+  "mcq2|what is the first step before beginning any data analysis tasks?|collecting raw data||drawing conclusions||importing pertinent libraries and modules||presenting results": {
+    "ans": "Collecting raw data"
+  },
+  "mcq2|security gaps only affect hardware, not data.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which of the following describes implicit type conversion in python?|python automatically converts types in some cases||python does not allow type conversion||type conversion is only possible with user-defined functions||you manually convert types using built-in functions": {
+    "ans": "Python automatically converts types in some cases"
+  },
+  "mcq2|which is a correct way to create a 2x3 array of zeros in numpy?|np.arange(2,3)||np.array([2,3])||np.ones((2,3))||np.zeros((2,3))": {
+    "ans": "np.zeros((2,3))"
+  },
+  "mcq2|what is the default integrated development environment bundled with the standard python distribution?|google collab||idle||pycharm||vs code": {
+    "ans": "IDLE"
+  },
+  "mcq2|what is the main difference between a list and a tuple in python?|both are immutable||both are mutable||lists are immutable, tuples are mutable||lists are mutable, tuples are immutable": {
+    "ans": "Lists are mutable, tuples are immutable"
+  },
+  "mcq2|what is the output of the following code: fruits = [\"mango\", \"banana\", \"apple\"]; print(fruits[1])|apple||banana||mango||orange": {
+    "ans": "banana"
+  },
+  "mcq2|given a = np.array([1,2,3]) and b = np.array([4,5,6]), what is the output of print(a + b)?|[1 2 3]||[3 7 9]||[4 5 6]||[5 7 9]": {
+    "ans": "[3 7 9]"
+  },
+  "mcq2|what is the output of the following code: array_samp = np.array([[5, 2, 6], [9, 3, 7]]); print(array_samp[0, 1])|2||3||5||6": {
+    "ans": "3"
+  },
+  "mcq2|suppose you are tasked with automating repetitive tasks in your workplace. how would you justify the use of python for this purpose?|python cannot interact with other software||python is only used for web development||python is too complex for beginners||python's clean and readable syntax makes it ideal for automating repetitive tasks efficiently": {
+    "ans": "Python's clean and readable syntax makes it ideal for automating repetitive tasks efficiently"
+  },
+  "mcq2|what is the method for accessing and manipulating subsets inside a numpy array?|filtering||indexing||slicing||sorting": {
+    "ans": "Slicing"
+  },
+  "mcq2|what is the main difference between symptoms and root causes?|symptoms are easy to fix; root causes cannot be fixed||symptoms are temporary; root causes are permanent||symptoms occur in hardware; root causes occur in software||symptoms require tools; root causes require user reports": {
+    "ans": "Symptoms are temporary; root causes are permanent"
+  },
+  "mcq2|in a digital portfolio, including work samples is important because:|it helps to fill empty space||it makes the portfolio longer||it provides evidence of your skills and achievements||it replaces the need for a cv": {
+    "ans": "It provides evidence of your skills and achievements"
+  },
+  "mcq2|security threats can include______________|antivirus updates||malware, phishing attacks, and unauthorized access||synchronization failures||task manager monitoring": {
+    "ans": "Malware, phishing attacks, and unauthorized access"
+  },
+  "mcq2|the “contact information” section in a portfolio should include:|full address, including street and house number||nicknames and personal social media handles||only a phone number||professional email and linkedin profile": {
+    "ans": "Professional email and LinkedIn profile"
+  },
+  "mcq2|troubleshooting should focus on treating symptoms rather than identifying root causes.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|which of the following best defines a professional portfolio?|a collection of random personal photos||a list of social media profiles||a private diary of learning experiences||a structured collection showcasing skills, experiences, and achievements": {
+    "ans": "A structured collection showcasing skills, experiences, and achievements"
+  },
+  "mcq2|malware infections are considered a type of security threat.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which of the following is an example of a system-level diagnostic tool?|antivirus||nagios||task manager||wireshark": {
+    "ans": "Nagios"
+  },
+  "mcq2|monitoring systems like nagios or zabbix primarily help with:|editing system files||installing hardware||real-time visibility of it infrastructure||running antivirus scans": {
+    "ans": "Real-time visibility of IT infrastructure"
+  },
+  "mcq2|which of the following is not typically a section of a professional portfolio?|education & certifications||hobbies unrelated to career goals||personal statement/introduction||work samples/projects": {
+    "ans": "Hobbies unrelated to career goals"
+  },
+  "mcq2|how can online tools assist in creating a cv or resume in today’s digital world?|by eliminating the need for any formatting||by guaranteeing a job offer||by providing ready-made templates and customization options||by writing the entire cv or resume for you without any input": {
+    "ans": "By providing ready-made templates and customization options"
+  },
+  "mcq2|which of the following best describes a symptom in technical problem-solving?|a permanent fix to the system||a security vulnerability||the underlying cause of the problem||the visible sign of an issue": {
+    "ans": "The visible sign of an issue"
+  },
+  "mcq2|what is a benefit of using canva for cvs?|complex interface||creative design||high cost||limited templates": {
+    "ans": "Creative design"
+  },
+  "mcq2|the “5 whys” technique is primarily used to_______________|analyze security threats||collect system logs||identify the root cause of a problem||monitor network performance": {
+    "ans": "Identify the root cause of a problem"
+  },
+  "mcq2|what is a key component of a digital portfolio?|about me section||cover letter||references||salary expectations": {
+    "ans": "About Me section"
+  },
+  "mcq2|what is a key feature of canva when creating a cv?|automatic grammar correction||built-in plagiarism checker||drag-and-drop design interface||step-by-step cv builder with guided prompts": {
+    "ans": "Step-by-step CV builder with guided prompts"
+  },
+  "mcq2|what should be avoided in a professional email address?|casual names||company domain||full name||professional title": {
+    "ans": "Company domain"
+  },
+  "mcq2|what should be included in the 'work samples' section?|family photos||favorite books||personal hobbies||project descriptions": {
+    "ans": "Project descriptions"
+  },
+  "mcq2|which strategy supports the continuous effectiveness of digital solutions?|avoiding workflow mapping||ignoring employee training||limiting integrations with other systems||regular reviews and updates": {
+    "ans": "Regular reviews and updates"
+  },
+  "mcq2|on which platform do freelancers usually create “gigs” or service listings to attract clients?|fiverr||linkedin||toptal||upwork": {
+    "ans": "Fiverr"
+  },
+  "mcq2|which of the following is an example of a cloud solution?|amazon cloud||ifttt||slack||trello": {
+    "ans": "Amazon Cloud"
+  },
+  "mcq2|peopleperhour primarily matches freelancers with clients by:|allowing freelancers to send proposals to client projects||connecting only tech professionals||offering only hourly contracts||posting gigs for fixed prices only": {
+    "ans": "Allowing freelancers to send proposals to client projects"
+  },
+  "mcq2|what does swot stand for in organizational analysis?|security, workflow, operations, tools||software, workflow, optimization, technology||strengths, weaknesses, opportunities, threats||systems, weaknesses, options, targets": {
+    "ans": "Strengths, Weaknesses, Opportunities, Threats"
+  },
+  "mcq2|which platform is known for connecting businesses with top vetted freelancers, often for high-end projects?|fiverr||peopleperhour||toptal||upwork": {
+    "ans": "Upwork"
+  },
+  "mcq2|according to the tips for learners, which platform is recommended for beginners to build confidence and collect reviews?|fiverr||peopleperhour||toptal||upwork": {
+    "ans": "Fiverr"
+  },
+  "mcq2|customization ensures that digital tools fit actual workflows rather than forcing employees to adapt.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|how do digital job platforms support the gig economy?|by enabling individuals to offer services and connect with clients globally||by offering only full-time employment||by providing free entertainment||by selling physical products": {
+    "ans": "By enabling individuals to offer services and connect with clients globally"
+  },
+  "mcq2|how does the gig economy differ from traditional employment?|employees receive fixed monthly salaries from one employer.||individuals work on short-term projects and connect with multiple clients instead of holding long-term employment with a single employer.||jobs are only available in local areas.||workers are required to work in a physical office every day.": {
+    "ans": "Individuals work on short-term projects and connect with multiple clients instead of holding long-term employment with a single employer."
+  },
+  "mcq2|which tool helps prevent data management issues?|antivirus programs||cloud storage solutions||instant messaging apps||video conferencing software": {
+    "ans": "Cloud storage solutions"
+  },
+  "mcq2|which digital tool is most appropriate for addressing communication gaps?|automation tools||collaboration platforms||encryption software||file backup systems": {
+    "ans": "Collaboration platforms"
+  },
+  "mcq2|customizing digital tools is important because _________________|it ensures tools fit the organization’s workflows and culture||it forces employees to adapt to rigid processes||it prevents scalability||it removes the need for monitoring": {
+    "ans": "It ensures tools fit the organization’s workflows and culture"
+  },
+  "mcq2|what is a unique feature of upwork?|no bidding required||option to work on both short-term and long-term contracts||secure payment protection and milestone-based contracts||strong focus on creative services": {
+    "ans": "Secure payment protection and milestone-based contracts"
+  },
+  "mcq2|regular monitoring and training are unnecessary once a digital tool is implemented.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|what is the main purpose of digital job platforms like fiverr and toptal?|to connect skilled individuals with clients needing services||to play online games||to share personal photos||to watch movies": {
+    "ans": "To connect skilled individuals with clients needing services"
+  },
+  "mcq2|when evaluating digital tools, which factor ensures that a tool can grow with an organization?|accessibility||functionality||scalability||security": {
+    "ans": "Scalability"
+  },
+  "mcq2|which of the following is a digital job platform used for freelancing opportunities?|facebook||instagram||linkedin||upwork": {
+    "ans": "Upwork"
+  },
+  "mcq2|optimization of digital tools includes_____________.|avoiding automation||ignoring user feedback||monitoring performance and refining workflows||restricting accessibility": {
+    "ans": "Monitoring performance and refining workflows"
+  },
+  "mcq2|why is it important to create a professional presence on freelancing platforms?|to attract potential clients or employers||to buy products online||to play games with friends||to watch educational videos": {
+    "ans": "To attract potential clients or employers"
+  },
+  "mcq2|which of the following is not a principle of creative technology use?|collaboration enhancement||exploration and experimentation||flexible thinking||ignoring workflow challenges": {
+    "ans": "Ignoring workflow challenges"
+  },
+  "mcq2|peer learning and mentorship help in digital skills development by______________.|limiting experimentation||providing practical guidance and shared experiences||reducing competence mapping||replacing training entirely": {
+    "ans": "Providing practical guidance and shared experiences"
+  },
+  "mcq2|a key advantage of online income opportunities is:|global access to customers||high entry costs||inflexible working hours||limited market reach": {
+    "ans": "Global access to customers"
+  },
+  "mcq2|which of the following is a strategy to enhance digital skills?|avoiding reflection||ignoring workflow improvements||skipping peer feedback||targeted training and learning": {
+    "ans": "Targeted training and learning"
+  },
+  "mcq2|digital entrepreneurship refers to:|investing only in stock markets||selling physical goods in a local store||using digital technologies to create and grow businesses online||working only in traditional office jobs": {
+    "ans": "Using digital technologies to create and grow businesses online"
+  },
+  "mcq2|in the context of e-commerce, what can entrepreneurs sell online?|both physical products and digital items||only digital items||only physical products||only services": {
+    "ans": "Both physical products and digital items"
+  },
+  "mcq2|what is a common way content creators earn money online?|buying and reselling products||doing data entry jobs||monetizing through ads, sponsorships, or donations||teaching in physical classrooms": {
+    "ans": "Monetizing through ads, sponsorships, or donations"
+  },
+  "mcq2|digital creativity is about applying technology in rigid ways without adaptation.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|what monetization method fits a learner who enjoys teaching and wants to build a youtube audience?|offering private lessons only||posting tutorials and monetizing with ads||selling crafts on instagram||writing blog articles only": {
+    "ans": "Posting tutorials and monetizing with ads"
+  },
+  "mcq2|self-assessment and competence mapping help identify where learning efforts should be focused.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which of the following is a globally recognized digital payment platform best suited for freelancers, e-commerce sellers, and small businesses?|payoneer||paypal||venmo||western union": {
+    "ans": "PayPal"
+  },
+  "mcq2|which domain is part of digital competence?|cooking skills||physical fitness||technical skills||travel planning": {
+    "ans": "Technical skills"
+  },
+  "mcq2|which of the following is a key focus of digital entrepreneurship as described in the session?|avoiding online payment systems||earning money only through traditional office jobs||limiting business to local audiences||monetizing skills using digital platforms": {
+    "ans": "Monetizing skills using digital platforms"
+  },
+  "mcq2|which of the following is an example of applying digital tools creatively?|automating repetitive reporting tasks||avoiding dashboards||copying data manually||using a tool only for default features": {
+    "ans": "Using a tool only for default features"
+  },
+  "mcq2|which of the following is an example of digital entrepreneurship?|opening a roadside cafe||running a traditional taxi service||starting a youtube channel that earns ad revenue||teaching only in a physical classroom": {
+    "ans": "Starting a YouTube channel that earns ad revenue"
+  },
+  "mcq2|which activity promotes digital creativity?|avoiding collaboration||copying existing workflows exactly||experimenting with features and integrations||only following standard procedures": {
+    "ans": "Experimenting with features and integrations"
+  },
+  "mcq2|digital competence refers to_________________.|avoiding innovation||leveraging technology effectively, efficiently, and safely||memorizing it manuals||only knowing how to use software": {
+    "ans": "Leveraging technology effectively, efficiently, and safely"
+  },
+  "mcq2|how can project management apps like trello or asana be used creatively?|automating reminders and notifications||avoiding team collaboration||only for creating tasks||restricting user access": {
+    "ans": "Only for creating tasks"
+  },
+  "mcq2|which of the following is not a common service offered by freelancers?|data entry||graphic design||manufacturing||tutoring": {
+    "ans": "Manufacturing"
+  },
+  "mcq2|which of the following is not a type of content commonly produced by content creators?|blogs||podcasts||textbooks||youtube videos": {
+    "ans": "Blogs"
+  },
+  "mcq2|what will be the output of the following code? x = 5 y = 2 print(x // y)|2||2.5||3||error": {
+    "ans": "Error"
+  },
+  "mcq2|what will be the output of the following code: print(type(3.14))?|<class 'double'>||<class 'float'>||<class 'int'>||<class 'str'>": {
+    "ans": "<class 'float'>"
+  },
+  "mcq2|which of the following is a valid variable name in python?|2value||value 2||value-2||value_2": {
+    "ans": "value_2"
+  },
+  "mcq2|what does python use to define blocks of code?|curly braces {}||indentation||parentheses ()||semicolons;": {
+    "ans": "Indentation"
+  },
+  "mcq2|what will be the output of this code? x = 7 if x > 10: print(\"a\") elif x > 5: print(\"b\") else: print(\"c\")|a||b||c||no output": {
+    "ans": "C"
+  },
+  "mcq2|what does the following code do count = 0 while count < 3: print(\"hi\") count += 1|infinite loop||prints \"hi\" once||prints \"hi\" three times||syntax error": {
+    "ans": "Prints \"Hi\" three times"
+  },
+  "mcq2|what is the correct way to output \"hello, world!\" in python?|cout << \"hello, world!\"||echo(\"hello, world!\")||print(\"hello, world!\")||printf(\"hello, world!\")": {
+    "ans": "print(\"Hello, World!\")"
+  },
+  "mcq2|write the output (assume input) input: hayat name = input(\"enter your name: \") print(\"hello, \" + name + \"!\")|enter your name: hayat||enter your name: hayat hello, hayat!||enter your name: hello, hayat!||hello, hayat!": {
+    "ans": "Enter your name: Hayat Hello, Hayat!"
+  },
+  "mcq2|which of the following is the correct way to declare a variable in python?|int x = 5||var x = 5||x := 5||x = 5": {
+    "ans": "x = 5"
+  },
+  "mcq2|what is the output of this code? fruits = [\"mango\", \"banana\", \"juice\"] fruits.append(\"date\") print(fruits[-1])|\"date\"||\"juice\"||\"mango\"||error": {
+    "ans": "\"date\""
+  },
+  "mcq2|what is returned by a python function if no return statement is explicitly used?|0||an arbitrary value||an empty string \"\"||none": {
+    "ans": "None"
+  },
+  "mcq2|what will be the output? def greet(name): return f\"hi {name}\" print(greet(\"sam\"))|greet(\"sam\")||hi||hi name||hi sam": {
+    "ans": "Hi Sam"
+  },
+  "mcq2|what is the output of this code? assume a file example.txt contains: hello digital literacy with open(\"example.txt\", \"r\") as file: print(file.read())|error||hello digital literacy||hello world||sample.txt": {
+    "ans": "Error"
+  },
+  "mcq2|which function is used to write a line to a file?|print()||write()||writefile()||writeline()": {
+    "ans": "write()"
+  },
+  "mcq2|what is the output of the following code? my_list = [1, 2, 3,6] print(len(my_list))|2||3||4||error": {
+    "ans": "3"
+  },
+  "mcq2|what happens if you try to open a file in read mode ('r') and the file does not exist?|a new empty file is created.||an ioerror or filenotfounderror is raised.||the program continues without opening a file.||the program prompts the user to create the file.": {
+    "ans": "An IOError or FileNotFoundError is raised."
+  },
+  "mcq2|which mode should you use to open a file for writing and remove its existing content?|'a'||'r'||'w'||'x'": {
+    "ans": "'w'"
+  },
+  "mcq2|which method is used to read all lines of a file into a list of strings?|getlines()||read()||readline()||readlines()": {
+    "ans": "readlines()"
+  },
+  "mcq2|what is the correct way to define a function in python?|def myfunc():||define myfunc():||func myfunc():||function myfunc():": {
+    "ans": "def myFunc():"
+  },
+  "mcq2|what is numpy primarily used for in python?|image editing||numerical and scientific computing||text processing||web development": {
+    "ans": "Numerical and scientific computing"
+  },
+  "mcq2|what is the shape of the following numpy array? import numpy as np arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])print(arr.shape)|(1, 9)||(2, 3)||(3, 2)||(3, 3)": {
+    "ans": "(3, 2)"
+  },
+  "mcq2|what is the output of this code? import numpy as nparr = np.array([1, 2, 3, 4])print(arr[1:4:2])|[1, 2]||[1, 3]||[2, 3, 4]||[2, 4]": {
+    "ans": "[2, 4]"
+  },
+  "mcq2|what will be the output of this code? import numpy as np arr = np.array([10, 20, 30, 40]) print(arr[::-1])|[10, 20, 30, 40]||[30, 20, 10]||[40, 10]||[40, 30, 20, 10]": {
+    "ans": "[40, 10]"
+  },
+  "mcq2|what is the output of the following code? import numpy as nparr = np.array([1, 2, 3, 4])print(np.max(arr))|0||1||2||4": {
+    "ans": "4"
+  },
+  "mcq2|what is the output of the code below?|2||3||5||6": {
+    "ans": "3"
+  },
+  "mcq2|what will be printed by this code? import numpy as nparr = np.array([1, 2, 3, 4])print(np.mean(arr))|10||2||2.5||4": {
+    "ans": "2.5"
+  },
+  "mcq2|what is the output of the following? import numpy as nparr = np.array([1, 2, 3])print(np.square(arr))|[1, 2, 3]||[1, 4, 9]||[1, 8, 27]||[1.0, 1.41, 1.73]": {
+    "ans": "[1, 4, 9]"
+  },
+  "mcq2|what will be printed? import numpy as nparr = np.array([1, 2, 3, 4])print(np.sum(arr))|10||12||24||6": {
+    "ans": "6"
+  },
+  "mcq2|what will be the output of the following code? import numpy as nparr = np.array([40, 30, 20, 60, 50])print(arr[2])|20||30||40||60": {
+    "ans": "20"
+  },
+  "mcq2|what is the process of filling missing values with the mean, median, or mode called?|aggregation||encoding||imputation||scaling": {
+    "ans": "Imputation"
+  },
+  "mcq2|removing duplicate rows from a dataset helps ensure what?|data uniqueness||faster visualization||larger dataset size||more features": {
+    "ans": "Data uniqueness"
+  },
+  "mcq2|which technique scales data to the range of 0 to 1?|label encoding||normalization (min-max scaling)||standardization (z-score)||transformation": {
+    "ans": "Normalization (Min-Max Scaling)"
+  },
+  "mcq2|which function is commonly used to read a csv file in python?|csv.import()||numpy.read()||pandas.load_csv()||pandas.read_csv()": {
+    "ans": "pandas.read_csv()"
+  },
+  "mcq2|which visualization library is known for advanced statistical graphs like heatmaps and boxplots?|matplotlib||pandas||requests||seaborn": {
+    "ans": "Seaborn"
+  },
+  "mcq2|standardization transforms data to what characteristics?|all values positive||max value of 1||mean = 0 and standard deviation = 1||only integer values": {
+    "ans": "Mean = 0 and Standard Deviation = 1"
+  },
+  "mcq2|which library is mainly used for data manipulation and analysis in python?|matplotlib||openpyxl||pandas||requests": {
+    "ans": "Pandas"
+  },
+  "mcq2|what type of chart is most appropriate for showing the distribution of a single numerical variable, such as age?|bar chart||histogram||line chart||scatter plot": {
+    "ans": "Histogram"
+  },
+  "mcq2|what is the main purpose of the data acquisition phase?|cleaning missing data||gathering and importing relevant data||training machine learning models||visualizing datasets": {
+    "ans": "Gathering and importing relevant data"
+  },
+  "mcq2|which python library is primarily used for numerical operations and array processing?|numpy||pandas||seaborn||statsmodels": {
+    "ans": "NumPy"
   }
 }
