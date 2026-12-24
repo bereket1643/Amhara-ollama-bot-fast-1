@@ -1,1 +1,53 @@
-{}
+{
+  "mcq2|what is the best way to protect financial accounts from unauthorized access?|avoid installing antivirus software||share passwords with family||use strong passwords and enable 2fa||use the same password everywhere": {
+    "ans": "Use strong passwords and enable 2FA"
+  },
+  "mcq2|compare the roles of client-side and server-side javascript. which of the following best describes a task handled by server-side javascript?|controlling the dom in the browser.||displaying alerts in response to user actions.||handling user clicks and mouse movements.||manipulating files and generating dynamic responses for webpages.": {
+    "ans": "Manipulating files and generating dynamic responses for webpages."
+  },
+  "mcq2|which of the following is a safe practice when accessing mobile banking apps?|keep the app always logged in||share otp with friends||use secure, private networks||use them over public wi-fi": {
+    "ans": "Use secure, private networks"
+  },
+  "mcq2|how does javascript interact with the document object model (dom) in a webpage?|by applying styles to webpage elements||by controlling and updating webpage content dynamically||by creating the initial structure of the webpage||by storing user data permanently": {
+    "ans": "By controlling and updating webpage content dynamically"
+  },
+  "mcq2|what should you do immediately after completing a digital financial transaction on a shared device?|close the browser tab only||log out from the financial app||switch to a different app||turn off the device": {
+    "ans": "Turn off the device"
+  },
+  "mcq2|if you declare a variable in javascript as 'let data;', what will be its initial value?|0||empty string||null||undefined": {
+    "ans": "Undefined"
+  },
+  "mcq2|what should you do if you receive a message asking for your banking pin or otp?|forward it to a friend for advice||ignore or report it as a phishing attempt||reply to confirm your identity||share the details only if it looks urgent": {
+    "ans": "Ignore or report it as a phishing attempt"
+  },
+  "mcq2|which event occurs when a user clicks on an html element?|onchange||onclick||onkeypress||onmouseover": {
+    "ans": "onclick"
+  },
+  "mcq2|which of the following is a recommended strategy to reduce digital finance security risks?|disable antivirus protection||regularly update apps and devices||save login details on shared devices||use the same password for all accounts": {
+    "ans": "Regularly update apps and devices"
+  },
+  "mcq2|which of the following best describes a javascript array?|a function that performs mathematical operations.||a type of loop used to repeat code.||a variable that stores a single value only.||an ordered collection of values, all referenced by one variable name.": {
+    "ans": "An ordered collection of values, all referenced by one variable name."
+  },
+  "mcq2|how can you detect unauthorized activity in your financial accounts early?|avoid checking your balance often||disable transaction notifications||review transactions regularly and enable alerts||share your account with a trusted person": {
+    "ans": "Review transactions regularly and enable alerts"
+  },
+  "mcq2|which of the following is the correct syntax for a javascript function?|func sayhello() { alert(\"hello!\"); }||function = sayhello() { alert(\"hello!\"); }||function sayhello() { alert(\"hello!\"); }||function: sayhello() { alert(\"hello!\"); }": {
+    "ans": "function sayHello() { alert(\"Hello!\"); }"
+  },
+  "mcq2|why is it important to download financial apps only from official stores like google play or apple store?|they are more secure and verified||they load faster||they offer free bonuses||they use less mobile data": {
+    "ans": "They are more secure and verified"
+  },
+  "mcq2|which of the following is the correct way to declare a variable in javascript?|const name;||let name = \"sara\";||var name == \"sara\";||variable name = \"sara\";": {
+    "ans": "let name = \"sara\";"
+  },
+  "mcq2|which of these is used to add interactivity to a webpage?|css||html||javascript||sql": {
+    "ans": "JavaScript"
+  },
+  "mcq2|which operator would you use in javascript to check if two values are not equal?|!=||&&||+=||==": {
+    "ans": "!="
+  },
+  "mcq2|why might a web developer use comments in their javascript code?|to execute additional code during runtime.||to explain code, making it easier to understand, while being ignored by the browser.||to increase the speed of the webpage.||to prevent the code from being saved.": {
+    "ans": "To explain code, making it easier to understand, while being ignored by the browser."
+  }
+}
