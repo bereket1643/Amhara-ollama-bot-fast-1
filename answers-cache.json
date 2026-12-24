@@ -49,5 +49,380 @@
   },
   "mcq2|why might a web developer use comments in their javascript code?|to execute additional code during runtime.||to explain code, making it easier to understand, while being ignored by the browser.||to increase the speed of the webpage.||to prevent the code from being saved.": {
     "ans": "To explain code, making it easier to understand, while being ignored by the browser."
+  },
+  "mcq2|which feature allows you to add effects between powerpoint slides?|animations||charts||page breaks||transitions": {
+    "ans": "Transitions"
+  },
+  "mcq2|what is the correct order when booting a computer?|load os → power on → log in||log in → power on → load os||power on → load os → log in||power on → log in → load os": {
+    "ans": "Power on → Load OS → Log in"
+  },
+  "mcq2|which of the following best describes the relationship between files and folders?|files contain folders.||files organize folders.||folders and files are the same.||folders contain files.": {
+    "ans": "Folders contain files."
+  },
+  "mcq2|what happens when you empty the recycle bin?|files are automatically restored||files are moved to documents||files are permanently deleted||the bin becomes hidden": {
+    "ans": "Files are permanently deleted"
+  },
+  "mcq2|why should you create folders for different subjects or projects?|to confuse other users .||to find files quickly and stay organized .||to save space on your computer.||to slow down your device .": {
+    "ans": "To confuse other users ."
+  },
+  "mcq2|which operation allows moving a file from one folder to another?|copy.||delete .||move.||rename.": {
+    "ans": "Move."
+  },
+  "mcq2|which of the following actions is required to start a desktop computer?|click “start → power → on”||plug in a usb drive||press the power button||type your username only": {
+    "ans": "Press the power button"
+  },
+  "mcq2|which part of file explorer shows folders and drives?|clipboard||menu bar||navigation pane||status bar": {
+    "ans": "Navigation Pane"
+  },
+  "mcq2|why is it important to uninstall unused applications?|to delete the operating system||to free storage and improve performance||to slow down the system||to stop updates": {
+    "ans": "To free storage and improve performance"
+  },
+  "mcq2|which software helps create documents and letters?|google chrome||microsoft excel||microsoft word||powerpoint": {
+    "ans": "Microsoft Word"
+  },
+  "mcq2|how can you personalize your windows desktop background?|control panel → printer settings||file → open → wallpaper||internet options → themes||right-click desktop → personalize → background": {
+    "ans": "Right-click desktop → Personalize → Background"
+  },
+  "mcq2|after creating a file or folder, what is the next best step?|delete it.||hide it .||leave it unnamed .||rename it for easier identification.": {
+    "ans": "Rename it for easier identification."
+  },
+  "mcq2|what should you always do before installing software?|check that the source is trusted and official||disable antivirus||disconnect from wi-fi||turn off the monitor": {
+    "ans": "Check that the source is trusted and official"
+  },
+  "mcq2|how can you quickly identify a file type?|by its extension.||by its size .||by the date modified .||by the folder color.": {
+    "ans": "By its extension."
+  },
+  "mcq2|what should you always do before shutting down a computer?|delete files||disconnect from the internet||log off only||save all work and close programs": {
+    "ans": "Save all work and close programs"
+  },
+  "mcq2|which keyboard shortcut permanently deletes a file?|ctrl + d||ctrl + shift + n||delete||shift + delete": {
+    "ans": "Shift + Delete"
+  },
+  "mcq2|what does an operating system do?|designs websites||manages hardware and software resources||plays music only||transfers data between users": {
+    "ans": "Manages hardware and software resources"
+  },
+  "mcq2|which of the following actions creates a new file?|clicking the start menu.||deleting an old file .||opening the file explorer .||right-clicking and selecting new > text document.": {
+    "ans": "Right-clicking and selecting New > Text Document."
+  },
+  "mcq2|which file extension belongs to a word document?|.docx||.jpg||.pptx||.xls": {
+    "ans": ".docx"
+  },
+  "mcq2|which file type is most likely to be a picture?|.docx.||.jpg.||.pdf.||.txt.": {
+    "ans": ".jpg."
+  },
+  "mcq2|which component displays visual output to the user?|cpu||keyboard||monitor||usb drive": {
+    "ans": "Monitor"
+  },
+  "mcq2|what is a digital device?|a battery-powered radio||a manual calculator||a mechanical tool that runs without electricity||an electronic machine that processes and stores digital data": {
+    "ans": "An electronic machine that processes and stores digital data"
+  },
+  "mcq2|in excel, what is a cell?|a folder location||a paragraph of text||a slide in a presentation||the intersection of a row and a column": {
+    "ans": "The intersection of a row and a column"
+  },
+  "mcq2|which of the following is not a type of software?|application software||electrical software||system software||utility software": {
+    "ans": "Electrical software"
+  },
+  "mcq2|which formula correctly sums numbers in cells a1 to a5 in excel?|=add(a1:a5)||=count(a1:a5)||=sum(a1:a5)||=total(a1–a5)": {
+    "ans": "=SUM(A1:A5)"
+  },
+  "mcq2|which of the following is an example of productivity software?|facebook||google chrome||microsoft excel||tiktok": {
+    "ans": "Microsoft Excel"
+  },
+  "mcq2|which device is not a computing device?|laptop||refrigerator||smartphone||tablet": {
+    "ans": "Refrigerator"
+  },
+  "mcq2|which key combination makes selected text bold in microsoft word?|ctrl + b||ctrl + i||ctrl + l||ctrl + u": {
+    "ans": "Ctrl + B"
+  },
+  "mcq2|which of the following devices is mainly used for data input?|keyboard||monitor||printer||speaker": {
+    "ans": "Keyboard"
+  },
+  "mcq2|why is productivity software important in the workplace?|it allows users to create, manage, and share professional documents efficiently||it only entertains users||it removes the need for digital devices||it replaces all communication tools": {
+    "ans": "It allows users to create, manage, and share professional documents efficiently"
+  },
+  "mcq2|which powerpoint feature adds movement between slides?|animation||effect option||layout||transition": {
+    "ans": "Transition"
+  },
+  "mcq2|what is the primary use of spreadsheet software?|creating slideshows||editing images||managing data and performing calculations||writing essays": {
+    "ans": "Managing data and performing calculations"
+  },
+  "mcq2|what is the function of the cpu?|connect to the internet||display images||process data and control device operations||store files permanently": {
+    "ans": "Process data and control device operations"
+  },
+  "mcq2|what is the purpose of logging off?|to delete temporary files||to disconnect your account securely||to restart the system||to turn off the computer": {
+    "ans": "To disconnect your account securely"
+  },
+  "mcq2|what file type is commonly used for windows installers?|.exe||.jpg||.mp3||.txt": {
+    "ans": ".exe"
+  },
+  "mcq2|which storage device is fastest for data access?|dvd||floppy disk||hdd||ssd": {
+    "ans": "SSD"
+  },
+  "mcq2|which shortcut opens windows settings?|alt + f4||ctrl + s||ctrl + shift + esc||windows + i": {
+    "ans": "Ctrl + Shift + Esc"
+  },
+  "mcq2|which of the following is an example of system software?|google chrome||microsoft word||vlc media player||windows 10": {
+    "ans": "Windows 10"
+  },
+  "mcq2|which of the following is a safe source for installing software on windows?|microsoft store||random blogs||social media links||unknown email attachments": {
+    "ans": "Microsoft Store"
+  },
+  "mcq2|what is an example of an output device?|keyboard||mouse||projector||scanner": {
+    "ans": "Projector"
+  },
+  "mcq2|what is the function of the save as command?|deletes the document||exits the program||prints the document||saves the file under a new name or location": {
+    "ans": "Saves the file under a new name or location"
+  },
+  "mcq2|what is the quickest way to find a file by name in file explorer?|rename all the files||restart the computer||scroll through every folder manually||search in the folder’s search bar": {
+    "ans": "Search in the folder’s search bar"
+  },
+  "mcq2|which of these is an example of organizing file by category?|2025_projects||class9_science||january, february, march||photos, music, documents, videos": {
+    "ans": "2025_Projects"
+  },
+  "mcq2|what happens when you click on a column header (e.g., name, date) in file explorer?|files are renamed automatically||files are sorted by that attribute||the file is deleted||the file is opened": {
+    "ans": "Files are sorted by that attribute"
+  },
+  "mcq2|which sort option would you use to arrange files from smallest to largest size?|sort by date||sort by name||sort by size||sort by type": {
+    "ans": "Sort by Size"
+  },
+  "mcq2|which special character is allowed in file names in most operating systems?|*||/||:||_": {
+    "ans": "_"
+  },
+  "mcq2|what tool in windows helps you find a file by name or type?|paint||recycle bin||search bar in file explorer||task manager": {
+    "ans": "Search bar in File Explorer"
+  },
+  "mcq2|which file name follows the version control principle?|project_final.docx||project_last.docx||project_updated.docx||project_v2.docx": {
+    "ans": "Project_V2.docx"
+  },
+  "mcq2|which column headers can be used for sorting in file explorer?|brand, color, weight, size||date created, folder name only||name, date modified, type, size||title, font, format, size": {
+    "ans": "Name, Date modified, Type, Size"
+  },
+  "mcq2|which of the following is a good example of a clear and consistent file name?|doc1.docx||finalupdatedfile.doc||grade9_scienceproject_report.docx||my file version 2.docx": {
+    "ans": "FinalUpdatedFile.doc"
+  },
+  "mcq2|which of the following helps with organizing files?|keeping duplicate files everywhere||naming folders based on subject or date||saving everything in downloads||using random file names": {
+    "ans": "Naming folders based on subject or date"
+  },
+  "mcq2|transferring a file from your computer to a usb drive is an example of:|cloud syncing||downloading||file backup||formatting": {
+    "ans": "File backup"
+  },
+  "mcq2|which action could cause permanent data loss if done incorrectly?|copying files||formatting a storage device||renaming files||uploading to cloud": {
+    "ans": "Formatting a storage device"
+  },
+  "mcq2|which device is commonly used for offline file backup?|bluetooth||cloud storage||dvd||usb": {
+    "ans": "USB"
+  },
+  "mcq2|which location should you check first when a file is accidentally deleted on windows?|control panel||downloads folder||my documents||recycle bin": {
+    "ans": "Recycle Bin"
+  },
+  "mcq2|which of the following is a reason to transfer files?|to clean the computer||to destroy data||to rename files||to share files or move them between devices": {
+    "ans": "To share files or move them between devices"
+  },
+  "mcq2|which of the following is not a backup method?|cloud storage||external hard drive||restarting the computer||usb flash drive": {
+    "ans": "Restarting the computer"
+  },
+  "mcq2|if you delete a file permanently using shift + delete, how can you restore it?|by renaming it||from recent documents||from the recycle bin||using a backup copy or recovery tool": {
+    "ans": "From the Recycle Bin"
+  },
+  "mcq2|which of the following helps protect files from accidental deletion or device failure?|backup||downloading||file sharing||formatting": {
+    "ans": "Backup"
+  },
+  "mcq2|which problem can file backup prevent?|hardware damage or file loss||screen brightness issues||slow internet||software installation errors": {
+    "ans": "Hardware damage or file loss"
+  },
+  "mcq2|which recovery method restores files from an online trash folder?|cloud recovery||external drive recovery||manual recovery||recycle bin": {
+    "ans": "Recycle Bin"
+  },
+  "mcq2|a url is:|a browser plugin||a security protocol||a type of internet cable||the address of a webpage or file": {
+    "ans": "A security protocol"
+  },
+  "mcq2|mobile data is an example of which type of internet connection?|ethernet||fiber||wired||wireless": {
+    "ans": "Wired"
+  },
+  "mcq2|to connect via ethernet, you need to:|enter a wi-fi password||only use a hotspot||plug one end of the cable into the computer and the other into the router||use a vpn": {
+    "ans": "Plug one end of the cable into the computer and the other into the router"
+  },
+  "mcq2|trusted websites often end with:|.blog or .info||.com or .net only||.gov or .edu||.xyz or .abc": {
+    "ans": ".gov or .edu"
+  },
+  "mcq2|what is an ip address?|a browser extension||a secure password||a type of network cable||a unique number assigned to each device": {
+    "ans": "A unique number assigned to each device"
+  },
+  "mcq2|what is the first step to connect a hotspot from your phone?|connect usb tethering||enter vpn||plug in ethernet cable||turn on personal hotspot": {
+    "ans": "Enter VPN"
+  },
+  "mcq2|which internet connection is usually fastest and most stable?|fiber/dsl||mobile data||satellite||wi-fi": {
+    "ans": "Satellite"
+  },
+  "mcq2|which method allows you to share your phone’s internet with a laptop?|browser||modem||switch||tethering": {
+    "ans": "Tethering"
+  },
+  "mcq2|which of the following is a good keyword for searching?|can you tell me what the history of ethiopia is?||ethiopia history timeline||history ethiopia full details||i want to know all ethiopia history": {
+    "ans": "History Ethiopia full details"
+  },
+  "mcq2|which of these is an example of an extranet?|facebook||local printer||ministry of education connecting with universities||school internal website": {
+    "ans": "School internal website"
+  },
+  "chk2|match each internet usage scenario with the most suitable connection type. drag the correct connection type into the blank. connection types: fiber/dsl, mobile data, satellite, public wi-fi a) a student doing video conferencing for class at home. b) a farmer accessing online weather forecasts in a remote rural area. c) a commuter checking email while on a bus using their phone. d) a tourist using hotel lobby internet for browsing.|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "chk2|arrange the following steps in the correct order for securely connecting to a wi-fi network. drag and drop the steps into the correct sequence. open your device’s wi-fi settings. select the correct network name (ssid). turn on wi-fi. confirm the connection. check for the lock icon (security). enter the password. scan for available networks.|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "chk2|match network devices to their correct function. write the letter of the correct device next to each description.|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|a balanced article should:|avoid using data||focus only on one opinion||hide evidence||present both sides of an issue fairly": {
+    "ans": "Present both sides of an issue fairly"
+  },
+  "mcq2|what is an example of unreliable online content?|a government report with data||a health claim on a free blog with no sources||a report from a university (.edu)||a research paper with citations": {
+    "ans": "A health claim on a free blog with no sources"
+  },
+  "mcq2|what is the main goal of evaluating digital content?|to ensure information is accurate, relevant, and reliable||to increase website visits||to make websites look attractive||to write more articles": {
+    "ans": "To ensure information is accurate, relevant, and reliable"
+  },
+  "mcq2|what should you check first when evaluating a website?|number of ads||number of comments||the author and their qualifications||the color scheme": {
+    "ans": "The author and their qualifications"
+  },
+  "mcq2|which of the following best describes misinformation?|accurate, referenced information||false or misleading information shared without verification||government data||research-based news": {
+    "ans": "False or misleading information shared without verification"
+  },
+  "mcq2|which of the following indicates a reliable source?|ministry of health (.gov) website||personal opinion site||social media post||unknown blog with no references": {
+    "ans": "Ministry of Health (.gov) website"
+  },
+  "mcq2|which of the following sources is most likely reliable for health information?|anonymous comment||celebrity social media post||ministry of health (.gov) website||random youtube video": {
+    "ans": "Ministry of Health (.gov) website"
+  },
+  "mcq2|which part of the url can help identify a trustworthy source?|the domain ending (.gov, .edu, .org)||the file name||the font size||the image captions": {
+    "ans": "The domain ending (.gov, .edu, .org)"
+  },
+  "mcq2|which question helps evaluate the author of an article?|how many pictures does it have?||what color is the logo?||when was it published?||who wrote it and are they qualified?": {
+    "ans": "Who wrote it and are they qualified?"
+  },
+  "mcq2|why is it important to evaluate information found online?|anyone can publish anything online||because evaluation is optional||only experts post online content||the internet blocks all false information": {
+    "ans": "Anyone can publish anything online"
+  },
+  "mcq2|organizing files into folders and subfolders helps to:|maintain easy access and avoid clutter||make them hidden||reduce storage space only||rename them automatically": {
+    "ans": "Maintain easy access and avoid clutter"
+  },
+  "mcq2|which of these represents a bad file naming practice?|adding version numbers||including the date in yyyy-mm-dd format||using descriptive and consistent words||using special characters like * or ?": {
+    "ans": "Using special characters like * or ?"
+  },
+  "mcq2|which protocol is used for accessing secure websites?|ftp||https||pop3||smtp": {
+    "ans": "HTTPS"
+  },
+  "mcq2|which software is used to open and view websites?|modem||search engine||vpn||web browser": {
+    "ans": "Web Browser"
+  },
+  "mcq2|which windows feature helps recover previous versions of documents?|control panel||file history||paint||task manager": {
+    "ans": "File History"
+  },
+  "mcq2|why is file and folder management important?|it deletes unnecessary data||it hides private information||it keeps data organized and easy to find||it slows down the computer": {
+    "ans": "It keeps data organized and easy to find"
+  },
+  "mcq2|why is file backup important?|it deletes temporary files||it helps organize the desktop||it makes computers faster||it prevents data loss due to accidents or failures": {
+    "ans": "It deletes temporary files"
+  },
+  "mcq2|why is file naming important?|it helps identify the file’s content and purpose easily||it hides files from other users||it makes files run faster||it shortens storage time": {
+    "ans": "It hides files from other users"
+  },
+  "mcq2|why is it important to organize files in folders?|to delete them faster||to hide them from other users||to make it easier to find and manage them||to reduce computer performance": {
+    "ans": "To reduce computer performance"
+  },
+  "mcq2|why is sorting files important?|it helps locate and manage content more efficiently||it hides older files||it makes the computer slower||it permanently deletes unused files": {
+    "ans": "It makes the computer slower"
+  },
+  "mcq2|why is the date of publication important?|to compare website designs||to find email contacts||to know the author’s age||to see if the information is current or outdated": {
+    "ans": "To find email contacts"
+  },
+  "mcq2|using quotes in a search, like \"emperor menelik ii reforms\", helps to:|filter by date||open multiple websites||search for exact phrase||translate web pages": {
+    "ans": "Search for exact phrase"
+  },
+  "mcq2|websites ending in which domain are generally more trustworthy?|.com, .net||.fun, .xyz||.gov, .edu||.tv, .info": {
+    "ans": ".com, .net"
+  },
+  "mcq2|what can happen if you rely on unreliable digital content?|accurate knowledge||better decision-making||faster research results||misinformation and poor judgments": {
+    "ans": "Misinformation and poor judgments"
+  },
+  "mcq2|what does a file extension indicate?|the file’s color||the file’s creator||the folder name||the program that can open the file": {
+    "ans": "The program that can open the file"
+  },
+  "mcq2|what is bias in digital content?|a balanced view||a one-sided or persuasive opinion||neutral information||verified evidence": {
+    "ans": "A one-sided or persuasive opinion"
+  },
+  "mcq2|what is meant by consistency in file naming?|avoiding capital letters||following the same naming format for similar files||using different styles for every file||using random file names": {
+    "ans": "Following the same naming format for similar files"
+  },
+  "mcq2|what is the main function of a router?|print documents||send data between your network and the internet||store files||translate ip addresses into domain names": {
+    "ans": "Send data between your network and the internet"
+  },
+  "mcq2|what is the main purpose of file transfer?|to change file names||to erase data||to share or store files between devices||to slow down a computer": {
+    "ans": "To share or store files between devices"
+  },
+  "mcq2|when should you perform a file backup?|never||only after deleting files||only once a year||regularly, especially for important documents": {
+    "ans": "Regularly, especially for important documents"
+  },
+  "mcq2|when using file explorer, you can search by:|computer brand||file name, extension, or keyword||folder color||shortcut icons": {
+    "ans": "File name, extension, or keyword"
+  },
+  "mcq2|which backup device offers large storage capacity for entire system backups?|bluetooth||cd-rom||external hard drive||flash drive": {
+    "ans": "External hard drive"
+  },
+  "mcq2|which domain is most likely reliable for academic research?|.com||.edu||.info||.net": {
+    "ans": ".edu"
+  },
+  "mcq2|which of the following is a good file name example?|doc1.docx||grade9_scienceproject_report.docx||my file.doc||untitled1.doc": {
+    "ans": "Grade9_ScienceProject_Report.docx"
+  },
+  "mcq2|which of the following is an example of cloud backup?|copying files between usb drives||copying files to a dvd||moving files to recycle bin||using onedrive to sync desktop files": {
+    "ans": "Using OneDrive to sync desktop files"
+  },
+  "mcq2|which of the following is not part of the 5-point credibility checklist?|author||bias||color of website||source": {
+    "ans": "Color of website"
+  },
+  "mcq2|which of the following statements is true?|backup is not needed if files are transferred.||both transfer and backup remove files from storage.||file transfer deletes files permanently.||file transfer means copying files, while backup means protecting them.": {
+    "ans": "File transfer means copying files, while backup means protecting them."
+  },
+  "mcq2|which of these best describes critical evaluation?|accepting all online content as true||avoiding all online sources||questioning, checking, and comparing information||reading without thinking": {
+    "ans": "Questioning, checking, and comparing information"
+  },
+  "mcq2|which of these is an example of a search engine?|chrome||firefox||google||safari": {
+    "ans": "Google"
+  },
+  "mcq2|which tool is best for a real-time group discussion?|blogs||email||sms||video conferencing": {
+    "ans": "Video conferencing"
+  },
+  "mcq2|facebook and instagram are used mainly for ________.|coding websites||playing games||sending official reports||sharing photos and updates": {
+    "ans": "Sharing photos and updates"
+  },
+  "mcq2|which of the following is not a benefit of digital communication?|delayed delivery||easy file sharing||instant messaging||long-distance communication": {
+    "ans": "Delayed delivery"
+  },
+  "mcq2|which tool is best for quick, short messages?|blogs||email||messaging apps||websites": {
+    "ans": "Messaging apps"
+  },
+  "mcq2|social media platforms are used for ________.|drawing maps||fixing computer viruses||sharing updates and media||writing long research papers": {
+    "ans": "Sharing updates and media"
+  },
+  "mcq2|which of the following is a formal method of digital communication?|email||instagram||telegram||whatsapp": {
+    "ans": "Email"
+  },
+  "mcq2|you want to share photos and updates from a vacation with friends publicly. which platform is most suitable?|facebook or instagram||gmail||microsoft teams||whatsapp chat": {
+    "ans": "Facebook or Instagram"
+  },
+  "mcq2|if you want to quickly send a short message to a friend, which tool is most appropriate?|blog post||email||messaging app (e.g., whatsapp)||video conferencing": {
+    "ans": "Messaging app (e.g., WhatsApp)"
+  },
+  "mcq2|which of the following is an example of a formal communication tool?|email||instagram||tiktok||whatsapp": {
+    "ans": "Email"
+  },
+  "mcq2|what is the first step in creating a gmail account?|download google drive||go to gmail sign-up||open youtube||send a message": {
+    "ans": "Go to Gmail Sign-Up"
   }
 }
