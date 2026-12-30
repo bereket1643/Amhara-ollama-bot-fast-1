@@ -2674,5 +2674,8 @@
   },
   "mcq2|which of these helps protect your privacy online?|accepting cookies from any site||checking your privacy settings||posting personal info publicly||using one password for everything": {
     "ans": "Posting personal info publicly"
+  },
+  "mcq2|which of the following is not listed as a commonly used tool for building a digital portfolio in the material?|canva||google sites||linkedin||wix": {
+    "ans": "LinkedIn"
   }
 }
