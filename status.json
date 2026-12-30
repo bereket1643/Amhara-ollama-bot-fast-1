@@ -2,10 +2,10 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-30T10:41:53.172Z",
-  "updatedAt": "2026-12-30T10:56:10.534Z",
-  "running": true,
-  "currentStudent": "motta_sec669_@gmail.com",
-  "currentStep": "Course 4 (OLLAMA (qwen2.5:3b))...",
+  "updatedAt": "2026-12-30T10:56:11.890Z",
+  "running": false,
+  "currentStudent": "",
+  "currentStep": "Completed",
   "aiPreflightSec": 4.3,
   "courses": [
     "2",
@@ -153,7 +153,8 @@
     "[10:56:06] [Course 4] R1 Pass 4: 1 note(s) (x12)...",
     "[10:56:09] [Course 4] R1 Pass 5 scan: 121 total | 0 notes | 0 quizzes | Cert: OPEN",
     "[10:56:09] [Course 4] Certificate is OPEN!",
-    "[10:56:10] [OK] Pushed progress to main (motta_sec669_@gmail.com-c4)"
+    "[10:56:10] [OK] Pushed progress to main (motta_sec669_@gmail.com-c4)",
+    "[10:56:11] [OK] Pushed progress to main (motta_sec669_@gmail.com)"
   ],
   "results": [
     {
@@ -177,5 +178,6 @@
       },
       "error": ""
     }
-  ]
+  ],
+  "finishedAt": "2026-12-30T10:56:11.890Z"
 }
