@@ -2467,5 +2467,212 @@
   },
   "mcq2|why is verifying data important in digital content creation?|to earn copyright protection||to improve computer performance||to make content look attractive||to prevent misinformation and maintain credibility": {
     "ans": "To prevent misinformation and maintain credibility"
+  },
+  "mcq2|which platform is mainly used for video sharing?|email||file storage||mobile payment||youtube": {
+    "ans": "YouTube"
+  },
+  "mcq2|microsoft word, google docs, and canva are tools that can be used to create text-based digital content.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|which factor is not part of the selection criteria for choosing a digital content creation tool?|brand popularity||compatibility||cost||ease of use": {
+    "ans": "Cost"
+  },
+  "mcq2|audio content includes all of the following except __________________.|audiobooks||infographics||music||voice notes": {
+    "ans": "Infographics"
+  },
+  "mcq2|reliable sources and proper crediting are not important in digital content creation.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|which tool can you use to create and edit text documents online?|adobe photoshop||google docs||microsoft excel||vlc media player": {
+    "ans": "Google Docs"
+  },
+  "mcq2|which of the following is not a principle of clear communication through digital media?|keep messages short and clear||maintain a consistent style and tone||use as many fonts and colors as possible||use visuals to support your message": {
+    "ans": "Use as many fonts and colors as possible"
+  },
+  "mcq2|which of the following statements best describes text-based digital content?|it cannot be shared online||it focuses on written communication and readability||it includes only spoken messages||it uses only video and sound": {
+    "ans": "It focuses on written communication and readability"
+  },
+  "mcq2|which of the following tools is best for creating flyers and posters?|microsoft publisher||notepad||windows media player||zoom": {
+    "ans": "Microsoft Publisher"
+  },
+  "mcq2|what should you do during the researching and gathering resources stage?|add visuals||choose fonts and colors||collect accurate and reliable information||publish your content": {
+    "ans": "Collect accurate and reliable information"
+  },
+  "mcq2|which feature helps organize long text into balanced sections?|animation effects||background color||columns||zoom tool": {
+    "ans": "Columns"
+  },
+  "mcq2|which formatting action helps make headings stand out?|increasing font size and applying color||removing bold styles||using smaller fonts||using the same color as body text": {
+    "ans": "Increasing font size and applying color"
+  },
+  "mcq2|which tab do you use to change the page orientation in a brochure?|home||insert||page design||review": {
+    "ans": "Page Design"
+  },
+  "mcq2|you must start every publication from a blank page; templates are not allowed.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|you cannot move or resize text boxes once they are created.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which of the following is best created using publisher instead of word?|essay||flyer or brochure||letter||report": {
+    "ans": "Flyer or brochure"
+  },
+  "mcq2|which of the following is true about templates in publisher?|they are pre-designed layouts for publications||they are used only for letters||they cannot be edited||they delete all text boxes automatically": {
+    "ans": "They are pre-designed layouts for publications"
+  },
+  "mcq2|which tool do you use to insert a text box in publisher?|file → new||home → paste||insert → draw text box||insert → picture": {
+    "ans": "Insert → Draw Text Box"
+  },
+  "mcq2|what is the first step when creating a simple publication?|adding images||formatting text||grouping objects||opening a blank document or choosing a template": {
+    "ans": "Opening a blank document or choosing a template"
+  },
+  "mcq2|what should you do to add an image to your publication?|go to file → save||go to home → font||go to insert → pictures||go to view → guides": {
+    "ans": "Go to Insert → Pictures"
+  },
+  "mcq2|which license allows others to use a work freely without giving credit?|cc by||cc by-nc||cc0||© copyright": {
+    "ans": "CC0"
+  },
+  "mcq2|which file format is best for sharing a final publication?|.jpg||.pdf||.pub||.txt": {
+    "ans": ".pdf"
+  },
+  "mcq2|which wrapping style makes text flow closely around the shape of the image?|behind text||square||tight||top and bottom": {
+    "ans": "Tight"
+  },
+  "mcq2|you should use random online images without checking permissions.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which of the following is true about copyright?|copyright protects the creator’s work||everything online is free to use||images cannot be copyrighted||only printed materials are protected": {
+    "ans": "Copyright protects the creator’s work"
+  },
+  "mcq2|what should you look for when searching for safe-to-use content online?|copyright © only||expensive images||images without titles||public domain or creative commons labels": {
+    "ans": "Public Domain or Creative Commons labels"
+  },
+  "mcq2|which option allows you to insert an image saved on your computer?|online pictures||pictures||shapes||wordart": {
+    "ans": "Pictures"
+  },
+  "mcq2|a clearly named file makes sharing and finding your publication easier.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what is the purpose of resizing an image using the corner handles?|add borders||change color||insert text||resize proportionally": {
+    "ans": "Resize proportionally"
+  },
+  "mcq2|which tab is used to insert an image in microsoft publisher?|home||insert||page design||review": {
+    "ans": "Insert"
+  },
+  "mcq2|which file format is best for sharing and printing a publication?|.docx||.jpg||.pdf||.pub": {
+    "ans": ".pdf"
+  },
+  "mcq2|when creating digital content, you should always:|avoid adding images||consider purpose, audience, format, and creativity||skip planning for faster results||use as many fonts as possible": {
+    "ans": "Consider purpose, audience, format, and creativity"
+  },
+  "mcq2|which font is recommended for readability in publications?|arial||comic sans||curlz mt||papyrus": {
+    "ans": "Arial"
+  },
+  "mcq2|proofreading before printing ensures professional output.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|after inserting an image, which handle helps resize proportionally?|bottom-center handle||corner handle||green rotation handle||top-left handle": {
+    "ans": "Corner handle"
+  },
+  "mcq2|which of the following is an example of safe online image use?|copying image from social media||ignoring creator information||using cc0 licensed image without credit||using © image without permission": {
+    "ans": "Ignoring creator information"
+  },
+  "mcq2|when adding an image to a “healthy eating” flyer, you should:|avoid images altogether||only use clip art||use a relevant image, like fruits or vegetables||use any random image": {
+    "ans": "Use a relevant image, like fruits or vegetables"
+  },
+  "mcq2|what is the first step in creating digital content?|editing and refining||finalizing and publishing||planning||researching and gathering resources": {
+    "ans": "Planning"
+  },
+  "mcq2|adding columns to a newsletter:|converts it to audio||makes the layout more balanced||removes all images||restricts text editing": {
+    "ans": "Restricts text editing"
+  },
+  "mcq2|you can move, resize, and rotate images in publisher.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|creative commons (cc) licenses allow:|commercial use without permission||copying and using content under specified conditions||editing your own files only||free use without credit in all cases": {
+    "ans": "Copying and using content under specified conditions"
+  },
+  "mcq2|which of these is an everyday example of a text-based publication?|audio podcast||digital artwork||flyer for a school event||online video tutorial": {
+    "ans": "Flyer for a school event"
+  },
+  "mcq2|why is digital content creation important?|it helps people communicate, share ideas, and express creativity||it limits access to online platforms||it reduces technology use||it replaces traditional learning completely": {
+    "ans": "It helps people communicate, share ideas, and express creativity"
+  },
+  "mcq2|which of the following is an acceptable way to share your publication?|all of the above||email attachment||print||usb drive": {
+    "ans": "All of the above"
+  },
+  "mcq2|before sharing online, you should:|check copyright and license||ignore image sources||remove your own credits||use any copyrighted image freely": {
+    "ans": "Check copyright and license"
+  },
+  "mcq2|exporting a pdf preserves the layout and allows easy sharing.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what does the cc by license allow?|restrict personal use||sell content without acknowledgment||use and modify content with credit to the creator||use content without credit": {
+    "ans": "Use and modify content with credit to the creator"
+  },
+  "mcq2|in designing publications, which principle improves visual appeal?|avoid headings||balance text and visuals with enough white space||clutter the page with images||only use black and white": {
+    "ans": "Balance text and visuals with enough white space"
+  },
+  "mcq2|which of these is an example of text-based digital content?|animation||infographic||podcast||social media post": {
+    "ans": "Podcast"
+  },
+  "mcq2|after creating a publication, the next step is:|close publisher immediately||edit and refine layout||ignore alignment||save as jpg only": {
+    "ans": "Edit and refine layout"
+  },
+  "mcq2|templates in publisher restrict all customization.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|how does publisher differ from word?|publisher focuses on layout and design||publisher has no text editing features||word cannot save files||word has more graphics templates": {
+    "ans": "Publisher focuses on layout and design"
+  },
+  "mcq2|which wrap text option follows the shape of the image closely?|behind text||square||through||tight": {
+    "ans": "Tight"
+  },
+  "mcq2|which of the following is an everyday example of digital content in ethiopia?|chalkboard notes||cv typed in microsoft word||handwritten school essay||printed newspaper": {
+    "ans": "CV typed in Microsoft Word"
+  },
+  "mcq2|columns help organize text for better readability.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|which of the following is not a step in creating a simple publication?|adding text and images||choosing a template or blank page||editing and refining||randomly placing text without formatting": {
+    "ans": "Randomly placing text without formatting"
+  },
+  "mcq2|why is proper file naming important?|it is optional and has no effect||only needed for pdfs||to avoid confusion and help identify files quickly||to make files hidden": {
+    "ans": "To avoid confusion and help identify files quickly"
+  },
+  "mcq2|wrapping text improves layout and readability.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|cc by-nc allows use for non-commercial projects with credit.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which of the following is an example of responsible online behavior?|downloading software from unknown websites||respecting others’ privacy and intellectual property rights||sharing other people’s photos without asking||using information found online without giving credit": {
+    "ans": "Respecting others’ privacy and intellectual property rights"
+  },
+  "mcq2|what is phishing?|a game you play online||a scam that tricks you into giving away personal information||a software update||a way to clean your device": {
+    "ans": "A scam that tricks you into giving away personal information"
+  },
+  "mcq2|you are creating a new email account. which password below would give you the strongest protection?|g@laxyr0ck#2025||happy123||myname2020||password": {
+    "ans": "G@laxyR0ck#2025"
+  },
+  "mcq2|what is a good example of online privacy protection?|logging in on random websites||not sharing sensitive info publicly||posting your home address on facebook||saving passwords in public computers": {
+    "ans": "Posting your home address on Facebook"
+  },
+  "mcq2|which of the following helps protect your device from viruses?|installing antivirus software||opening all email attachments||turning off security settings||using public wi-fi": {
+    "ans": "Installing antivirus software"
+  },
+  "mcq2|which of the following behaviors reflects good digital ethics?|cyberbullying others on social media||downloading copyrighted software for free||reporting harmful or abusive content online||sharing private information without consent": {
+    "ans": "Reporting harmful or abusive content online"
+  },
+  "mcq2|which of the following actions helps prevent unauthorized access to your online accounts?|logging in from public computers without signing out||sharing your login details with trusted friends||turning off all security updates||using unique passwords for different platforms": {
+    "ans": "Using unique passwords for different platforms"
+  },
+  "mcq2|which of the following is not considered personal data?|birthday||favorite color||name||phone number": {
+    "ans": "Favorite color"
+  },
+  "mcq2|what’s the danger of sharing personal data online?|being scammed or hacked||earning money||getting good grades||making new friends": {
+    "ans": "Being scammed or hacked"
+  },
+  "mcq2|which of these helps protect your privacy online?|accepting cookies from any site||checking your privacy settings||posting personal info publicly||using one password for everything": {
+    "ans": "Posting personal info publicly"
   }
 }
